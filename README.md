@@ -2,7 +2,7 @@
 
 [King’s College London](https://www.kcl.ac.uk/people/sarthak-talukdar) · [INSPIRE](https://inspirehep.net/authors/2750926) · [Google Scholar](https://scholar.google.com/citations?user=TLcUncMAAAAJ&hl=en&inst=15159612047463182172)  
 
-I study how excitations interact on two-dimensional surfaces in quantum field theory. I use Mathematica and Python to solve symmetry equations and test which solutions describe a physical system. I also co-authored a [book on topology, differential geometry and general relativity](https://github.com/sarthak-hep/sarthak-hep/blob/main/docs/book.md) for physics students.
+I study how excitations interact on two-dimensional surfaces in quantum field theory. I use Mathematica and Python to solve symmetry equations and test which solutions describe a physical system. Previously, I co-authored a [book on topology, differential geometry and general relativity](https://github.com/sarthak-hep/sarthak-hep/blob/main/docs/book.md) and [a book on group theory and lie algebra and its application in physics](https://doi.org/10.1140/epjs/s11734-024-01245-9) for physics students. 
 
 ## [Wilson surfaces and the conformal bootstrap](https://github.com/sarthak-hep/PhD-Upgrade#readme)
 
