@@ -4,7 +4,7 @@
 
 For my PhD, I majorly study how excitations interact on two-dimensional surfaces in quantum field theory. I use Mathematica and Python to solve symmetry equations and test which solutions describe a physical system. Previously, I co-authored a [book on topology, differential geometry and general relativity](https://github.com/sarthak-hep/sarthak-hep/blob/main/docs/book.md) and [a book on group theory and lie algebra and its application in physics](https://doi.org/10.1140/epjs/s11734-024-01245-9) for physics students. 
 
-## [Wilson Surfaces and the Conformal Bootstrap](https://github.com/sarthak-hep/PhD-Upgrade#readme)
+## [Wilson Surfaces and Conformal Bootstrap](https://github.com/sarthak-hep/PhD-Upgrade#readme)
 
 ![Three ways of pairing the same four operator insertions.](https://raw.githubusercontent.com/sarthak-hep/PhD-Upgrade/main/docs/channels.svg)
 
