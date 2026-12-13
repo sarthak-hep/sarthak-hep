@@ -1,6 +1,6 @@
 # Sarthak Talukdar
 
-[King’s College London](https://www.kcl.ac.uk/people/sarthak-talukdar) · [INSPIRE](https://inspirehep.net/authors/2750926) · [Google Scholar]([https://scholar.google.com/citations?user=TLcUncMAAAAJ&hl=en&inst=15159612047463182172])  
+[King’s College London](https://www.kcl.ac.uk/people/sarthak-talukdar) · [INSPIRE](https://inspirehep.net/authors/2750926) · [Google Scholar](https://scholar.google.com/citations?user=TLcUncMAAAAJ&hl=en&inst=15159612047463182172)  
 
 I study how excitations interact on two-dimensional surfaces in quantum field theory. I use Mathematica and Python to solve symmetry equations and test which solutions describe a physical system. I also co-authored a [book on topology, differential geometry and general relativity](https://github.com/sarthak-hep/sarthak-hep/blob/main/docs/book.md) for physics students.
 
