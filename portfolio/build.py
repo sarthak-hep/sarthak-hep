@@ -67,7 +67,8 @@ def native(page_url):
     directory=['| Co-author | Joint works |','| :-- | :-- |']
     for a in sorted(set(PEOPLE)-{ME}):
         refs=' · '.join(f'[{w["short"]} ({w["year"]})](#{w["year"]})' for w in WORKS if a in w['authors'])
-        directory.append(f'| {name(a)} | {refs} |')
+        label=f'[{name(a)}]({page_url}#author-{a})' if page_url else name(a)
+        directory.append(f'| {label} | {refs} |')
     header=f'# Publications and collaborations\n\n[Sarthak Talukdar]({GH}) · [Research portfolio]({PHD}blob/main/PORTFOLIO.md) · [INSPIRE](https://inspirehep.net/authors/2750926) · [Google Scholar](https://scholar.google.com/citations?user=TLcUncMAAAAJ&hl=en)\n\n'
     (DOCS/'publications.md').write_text(header+site+' · [All works by year](#all-publications-and-preprints)\n\n'+intro+'\n\n## Co-author index\n\n'+'\n'.join(directory)+'\n\n## All publications and preprints\n\n'+listing)
     return '## All publications and preprints\n\n'+links+'\n\n'+intro+'\n\n'+listing
@@ -79,9 +80,11 @@ def update(path,block,page_url):
         raise ValueError("Missing bibliography in "+str(path))
     mast=picture("Sarthak Talukdar · Conformal field theory, holography and AI for science",'masthead')
     top=top.replace('# Sarthak Talukdar\n',f'<a name="sarthak-talukdar"></a>\n\n# {mast}\n')
-    nav='[Publications](#all-publications-and-preprints)'
+    nav=f'[Publications]({page_url or "#all-publications-and-preprints"})'
+    mast_link=f'<a href="{page_url}#research">{mast}</a>' if page_url else mast
+    top=re.sub(r'(?m)^# (?:<a href="[^"]+">)?'+re.escape(mast)+r'(?:</a>)?$','# '+mast_link,top)
     target=(page_url+'#collaborations') if page_url else INDEX
-    top=re.sub(re.escape(nav)+r'(?: · \[Collaborations\]\([^)]+\))?',nav+f' · [Collaborations]({target})',top,count=1)
+    top=re.sub(r'\[Publications\]\([^)]+\)(?: · \[Collaborations\]\([^)]+\))?',nav+f' · [Collaborations]({target})',top,count=1)
     path.write_text(top.rstrip()+'\n\n'+block)
 
 def web_list():
@@ -145,6 +148,6 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('--phd',type=Path,default=ROOT.parent/'PhD-Upgrade')
     parser.add_argument('--group',type=Path,default=ROOT.parent/'Group-Theory-by-Mathematica-')
-    parser.add_argument('--url',default='',help='Base URL of a live Pages deployment, with trailing slash')
+    parser.add_argument('--url',default='https://sarthak-hep.github.io/sarthak-hep/',help='Base URL of a live Pages deployment, with trailing slash')
     args=parser.parse_args()
     build(args.phd,args.group,args.url)

@@ -2,7 +2,7 @@
 
 [Read the bibliography](../docs/publications.md) · [Research portfolio](https://github.com/sarthak-hep/PhD-Upgrade/blob/main/PORTFOLIO.md)
 
-The co-author map draws a line between two authors if they appear together on a listed work. Each publication contributes once, including papers that have both a DOI and an arXiv record. The signed solo article appears in the bibliography only. The map and year-by-year layout take inspiration from [Andreas Schachner’s publications page](https://andreasschachner.github.io/publications/).
+The co-author map draws a line between two authors if they appear together on a listed work. Each publication contributes once, including papers that have both a DOI and an arXiv record. The solo article appears in the bibliography only. The map and year-by-year layout take inspiration from [Andreas Schachner’s publications page](https://andreasschachner.github.io/publications/).
 
 ## Updating the list
 
@@ -14,7 +14,7 @@ With this repository, `PhD-Upgrade` and `Group-Theory-by-Mathematica-` checked o
 python3 portfolio/build.py
 ```
 
-For GitHub Pages, supply `--url` with the live base URL including its trailing slash. Without a URL, Markdown links to the downloadable HTML page. The build updates the profile, the bibliography in `PhD-Upgrade/PORTFOLIO.md`, the native author index and maps, and the standalone page in `docs/index.html`. Inspect both repositories before committing. Research text and the four figures are embedded during the build. The interactive page has no external script or font dependencies.
+The default links point to the [live portfolio](https://sarthak-hep.github.io/sarthak-hep/). Pass `--url ""` to link to the downloadable HTML instead. The build updates the profile, the bibliography in `PhD-Upgrade/PORTFOLIO.md`, the native author index and maps, and the standalone page in `docs/index.html`. Inspect both repositories before committing. Research text and the four figures are embedded during the build. The interactive page has no external script or font dependencies.
 
 ## Winter palette
 

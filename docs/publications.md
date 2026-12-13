@@ -2,9 +2,9 @@
 
 [Sarthak Talukdar](https://github.com/sarthak-hep) · [Research portfolio](https://github.com/sarthak-hep/PhD-Upgrade/blob/main/PORTFOLIO.md) · [INSPIRE](https://inspirehep.net/authors/2750926) · [Google Scholar](https://scholar.google.com/citations?user=TLcUncMAAAAJ&hl=en)
 
-[Download the interactive page (HTML)](https://github.com/sarthak-hep/sarthak-hep/raw/refs/heads/main/docs/index.html) · [All works by year](#all-publications-and-preprints)
+[Interactive author map](https://sarthak-hep.github.io/sarthak-hep/#collaborations) · [All works by year](#all-publications-and-preprints)
 
-<a href="https://github.com/sarthak-hep/sarthak-hep/blob/main/docs/publications.md#co-author-index"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/sarthak-hep/sarthak-hep/main/docs/network-mobile.svg"><img src="https://raw.githubusercontent.com/sarthak-hep/sarthak-hep/main/docs/network.svg" alt="Sarthak Talukdar and 7 co-authors. See the author index for all names and titles." width="100%"></picture></a>
+<a href="https://sarthak-hep.github.io/sarthak-hep/#collaborations"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/sarthak-hep/sarthak-hep/main/docs/network-mobile.svg"><img src="https://raw.githubusercontent.com/sarthak-hep/sarthak-hep/main/docs/network.svg" alt="Sarthak Talukdar and 7 co-authors. See the author index for all names and titles." width="100%"></picture></a>
 
 ST is Sarthak Talukdar. Lines connect authors who share a publication. A filled circle marks two works with me and an open circle marks one.
 
@@ -12,13 +12,13 @@ ST is Sarthak Talukdar. Lines connect authors who share a publication. A filled 
 
 | Co-author | Joint works |
 | :-- | :-- |
-| B. Ananthanarayan | [Topology and relativity (2026)](#2026) · [Group theory (2024)](#2024) |
-| Souvik Bera | [Topology and relativity (2026)](#2026) |
-| Subhasish Chakrabarty | [Topology and relativity (2026)](#2026) |
-| Souradeep Das | [Topology and relativity (2026)](#2026) · [Group theory (2024)](#2024) |
-| Chethan Krishnan | [FZZ duality (2025)](#2025) |
-| Amitabha Lahiri | [Topology and relativity (2026)](#2026) · [Group theory (2024)](#2024) |
-| Suhas Sheikh | [Topology and relativity (2026)](#2026) · [Group theory (2024)](#2024) |
+| [B. Ananthanarayan](https://sarthak-hep.github.io/sarthak-hep/#author-ananthanarayan) | [Topology and relativity (2026)](#2026) · [Group theory (2024)](#2024) |
+| [Souvik Bera](https://sarthak-hep.github.io/sarthak-hep/#author-bera) | [Topology and relativity (2026)](#2026) |
+| [Subhasish Chakrabarty](https://sarthak-hep.github.io/sarthak-hep/#author-chakrabarty) | [Topology and relativity (2026)](#2026) |
+| [Souradeep Das](https://sarthak-hep.github.io/sarthak-hep/#author-das) | [Topology and relativity (2026)](#2026) · [Group theory (2024)](#2024) |
+| [Chethan Krishnan](https://sarthak-hep.github.io/sarthak-hep/#author-krishnan) | [FZZ duality (2025)](#2025) |
+| [Amitabha Lahiri](https://sarthak-hep.github.io/sarthak-hep/#author-lahiri) | [Topology and relativity (2026)](#2026) · [Group theory (2024)](#2024) |
+| [Suhas Sheikh](https://sarthak-hep.github.io/sarthak-hep/#author-sheikh) | [Topology and relativity (2026)](#2026) · [Group theory (2024)](#2024) |
 
 ## All publications and preprints
 

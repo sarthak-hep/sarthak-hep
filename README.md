@@ -1,10 +1,10 @@
 <a name="sarthak-talukdar"></a>
 
-# <picture><img src="https://raw.githubusercontent.com/sarthak-hep/sarthak-hep/main/docs/masthead.svg" alt="Sarthak Talukdar · Conformal field theory, holography and AI for science" width="100%"></picture>
+# <a href="https://sarthak-hep.github.io/sarthak-hep/#research"><picture><img src="https://raw.githubusercontent.com/sarthak-hep/sarthak-hep/main/docs/masthead.svg" alt="Sarthak Talukdar · Conformal field theory, holography and AI for science" width="100%"></picture></a>
 
 **PhD candidate in theoretical physics** · Department of Mathematics, [King’s College London](https://www.kcl.ac.uk/people/sarthak-talukdar)
 
-[Research portfolio](https://github.com/sarthak-hep/PhD-Upgrade/blob/main/PORTFOLIO.md) · [INSPIRE](https://inspirehep.net/authors/2750926) · [Google Scholar](https://scholar.google.com/citations?user=TLcUncMAAAAJ&hl=en) · [Publications](#all-publications-and-preprints) · [Collaborations](https://github.com/sarthak-hep/sarthak-hep/blob/main/docs/publications.md)
+[Research portfolio](https://github.com/sarthak-hep/PhD-Upgrade/blob/main/PORTFOLIO.md) · [INSPIRE](https://inspirehep.net/authors/2750926) · [Google Scholar](https://scholar.google.com/citations?user=TLcUncMAAAAJ&hl=en) · [Publications](https://sarthak-hep.github.io/sarthak-hep/) · [Collaborations](https://sarthak-hep.github.io/sarthak-hep/#collaborations)
 
 I study how local excitations interact on a Wilson surface in a six-dimensional quantum field theory. Several candidate interactions can obey the same symmetries. **Which observable would tell them apart?** I use the conformal bootstrap, holography and symbolic computation in Mathematica and Python to answer that question.
 
@@ -47,9 +47,9 @@ The [evaluation](https://github.com/sarthak-hep/PhD-Upgrade/tree/main/verificati
 
 ## All publications and preprints
 
-[Co-author index](https://github.com/sarthak-hep/sarthak-hep/blob/main/docs/publications.md#co-author-index) · [Download the interactive page (HTML)](https://github.com/sarthak-hep/sarthak-hep/raw/refs/heads/main/docs/index.html)
+[Co-author index](https://github.com/sarthak-hep/sarthak-hep/blob/main/docs/publications.md#co-author-index) · [Interactive author map](https://sarthak-hep.github.io/sarthak-hep/#collaborations)
 
-<a href="https://github.com/sarthak-hep/sarthak-hep/blob/main/docs/publications.md#co-author-index"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/sarthak-hep/sarthak-hep/main/docs/network-mobile.svg"><img src="https://raw.githubusercontent.com/sarthak-hep/sarthak-hep/main/docs/network.svg" alt="Sarthak Talukdar and 7 co-authors. See the author index for all names and titles." width="100%"></picture></a>
+<a href="https://sarthak-hep.github.io/sarthak-hep/#collaborations"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/sarthak-hep/sarthak-hep/main/docs/network-mobile.svg"><img src="https://raw.githubusercontent.com/sarthak-hep/sarthak-hep/main/docs/network.svg" alt="Sarthak Talukdar and 7 co-authors. See the author index for all names and titles." width="100%"></picture></a>
 
 ST is Sarthak Talukdar. Lines connect authors who share a publication. A filled circle marks two works with me and an open circle marks one.
 
