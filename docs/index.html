@@ -1,0 +1,1278 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#27363F">
+<meta name="description" content="Publications and collaborators of Sarthak Talukdar, theoretical physicist at King’s College London. Conformal field theory, holography and AI for science.">
+<title>Publications and collaborations · Sarthak Talukdar</title>
+<style>
+:root {
+  --pine:#27363F; --berry:#6B212C; --branch:#685652;
+  --snow:#DCE0E8; --mist:#8EA1AE; --silver:#BEB3AC; --paper:#fff;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-padding-block:22px}
+body{margin:0;color:var(--pine);background:var(--paper);font:1.02rem/1.62 var(--sans)}
+[hidden]{display:none!important}
+#publications,#research{scroll-margin-top:200px}
+.controls,.graph.narrow{display:none}
+.enhanced .controls{display:flex}
+#tip{display:none}.enhanced #tip{display:inline}
+.wrap{max-width:1056px;width:92%;margin:auto}
+a,button{color:var(--berry);text-decoration-thickness:.07em;text-underline-offset:.2em}
+a:hover,button:hover{text-decoration:underline}
+a:hover{color:var(--pine)}
+:focus-visible{outline:2px solid var(--berry);outline-offset:4px}
+button,select{font:inherit;cursor:pointer}
+button{border:0;background:none;padding:.2rem 0;font-weight:600}
+button:disabled{color:var(--branch);cursor:default;text-decoration:none}
+h1,h2,h3,h4,p,figure{margin:0}
+#showResults{text-align:left;padding:0;text-decoration:underline}
+h1,h2,h3,h4,.identity{font-family:var(--serif);font-weight:400;line-height:1.14;text-wrap:pretty}
+h1{font-size:clamp(2.25rem,5.1vw,3.7rem);letter-spacing:-.038em;margin:2rem 0 .58rem}
+math annotation{display:none}
+h1 em{color:var(--berry);font-weight:400}
+h2{font-size:clamp(1.68rem,3vw,2.22rem);letter-spacing:-.023em}
+h3,h4{font-size:1.55rem}
+.skip{position:absolute;left:-1000px}
+.skip:focus{left:1rem;top:1rem;background:white;z-index:1;padding:.5rem}
+header,footer,.between,.identity,nav,.references,.key,.headnotes,.legend,.resources{display:flex;align-items:center}
+header,footer,.between,.headnotes{justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header{padding:1.1rem 0;border-bottom:1px solid var(--mist)}
+.identity{gap:0;color:var(--pine);font-size:1.57rem;letter-spacing:-.03em;text-decoration:none}
+.identity svg{width:55px;height:48px;margin-right:.64rem}
+nav,.references{gap:0;font-size:.94rem;flex-wrap:wrap}
+nav a+a{margin-left:1.5rem}
+nav a{color:var(--pine);text-decoration:none;padding:.42rem 0;border-bottom:2px solid transparent}
+nav a[aria-current]{border-color:var(--berry);color:var(--berry);font-weight:600}
+.headnotes{color:var(--branch);margin-bottom:1.2rem;font-size:.96rem}
+.references a+a{margin-left:1.25rem}
+.references a,.resources a{text-decoration:none;font-weight:600}
+.references a:hover,.resources a:hover{text-decoration:underline}
+#collaborations{background:var(--snow);border-top:2px solid var(--pine)}
+.figure-head{padding:1rem 1.65rem .15rem;gap:.5rem}
+.figure-head h2{font-size:1.62rem}
+.figure-head label{font-size:.9rem;align-items:center;gap:0;color:var(--branch)}
+select{margin-left:.72rem;border:1px solid var(--branch);border-radius:3px;color:var(--pine);padding:.46rem 1.6rem .46rem .72rem;background:#fff}
+.graph{display:block;width:100%;height:auto;max-width:880px;margin:0 auto}
+.graph .person{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.graph .person:active{cursor:grabbing}
+.graph .person:focus{outline:none}
+.graph .person:focus .halo{opacity:1}
+.person:hover .halo,.person[aria-pressed=true] .halo{opacity:1}
+.person[aria-pressed=true] .dot,.person:hover .dot{fill:var(--berry);stroke:var(--berry)}
+.person[aria-pressed=true] .author,.person:hover .author,.person:focus .author{fill:var(--berry);text-decoration:underline}
+.graph line.active{stroke:var(--berry);stroke-opacity:1}
+.graph line.muted{stroke-opacity:.12}
+.legend{gap:0;flex-wrap:wrap;color:var(--pine);font-size:.88rem}
+.key{margin-right:1.32rem}
+.key:before{margin-right:.46rem;content:"";width:.68rem;height:.68rem;border:2px solid var(--branch);border-radius:50%;box-sizing:border-box}
+.key.double:before{background:var(--pine);border-color:var(--pine);width:.92rem;height:.92rem}
+.key.self:before{background:var(--berry);border-color:var(--berry);width:1.06rem;height:1.06rem}
+figcaption{margin:0 1.65rem;border-top:1px solid var(--mist);padding:.83rem 0 1.02rem;font-size:.88rem}
+figcaption .between{gap:.55rem}
+figcaption p{margin-top:.24rem;color:var(--branch)}
+#works{margin-top:1.6rem}
+.results{padding-bottom:1rem;border-bottom:2px solid var(--pine);align-items:baseline}
+#status{font-size:.97rem;color:var(--branch)}
+.year{display:grid;grid-template-columns:15% minmax(0,1fr);padding:1.6rem 0 1.9rem;border-bottom:1px solid var(--silver)}
+.year h3{font-size:1.65rem;color:var(--branch);font-variant-numeric:lining-nums}
+article+article{padding-top:1.3rem;margin-top:1.3rem;border-top:1px solid var(--snow)}
+h4{font-size:clamp(1.32rem,2.35vw,1.68rem);line-height:1.24;letter-spacing:-.018em;max-width:58ch}
+h4 a{text-decoration:none;color:var(--pine)}
+h4 a:hover{color:var(--berry)}
+.authors{margin:.52rem 0 .16rem;font-size:.99rem}
+.authors .by{color:var(--pine);text-decoration:none}
+.authors .by[aria-current],.authors .by:hover{color:var(--berry);text-decoration:underline}
+.venue{font-size:.95rem;color:var(--branch)}
+.resources{font-size:.91rem;margin-top:.58rem;gap:0;flex-wrap:wrap}
+.resources a{white-space:nowrap;margin-right:1.35rem}
+.authors strong,.authors .by{white-space:nowrap}
+.references a:after,.resources a:after,nav a:last-child:after{content:"";display:inline-block;margin-left:.3em;width:.72em;height:.72em;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M1 11L11 1 M3 1H11V9' fill='none' stroke='%236B212C' stroke-width='1.4'/%3E%3C/svg%3E")}
+#research{max-width:800px;margin:2.6rem auto 4rem;font-size:1.085rem}
+#research h2{margin-top:2.7rem;border-top:1px solid var(--silver);padding-top:1.5rem}
+#research h3{margin-top:1.6rem}
+#research p{margin:1rem 0}
+#research svg{display:block;width:100%;height:auto;margin:1.45rem 0 .75rem}
+#research p.figure+p>em{display:block;color:var(--branch);font:.95rem/1.5 var(--sans)}
+table{border-collapse:collapse;line-height:1.48;font-size:.97rem}
+th,td{text-align:left;padding:.82rem .7rem;vertical-align:top;border-bottom:1px solid var(--silver)}
+th{background:var(--snow)}
+footer{margin-top:2rem;padding:.5rem 0 2.4rem;color:var(--branch);font-size:.9rem}
+@media(max-width:780px){
+  header{gap:.4rem}
+  .wrap{width:91%}
+  nav a+a{margin-left:1.15rem}
+  h1{margin-top:1.6rem}
+  .headnotes{gap:.55rem}
+  .year{grid-template-columns:13% 1fr}
+  .figure-head{padding:.9rem 1rem 0}
+  figcaption{margin:0 1rem}
+  .key{margin-right:1.12rem}
+}
+@media(max-width:680px){
+  .graph.wide{display:none}
+  .graph.narrow{display:block;max-width:450px}
+  .identity{font-size:1.46rem}
+  .identity svg{width:47px}
+  header{display:block;padding:.6rem 0 .55rem}
+  nav{justify-content:space-between;font-size:clamp(.77rem,3.52vw,.94rem);gap:0}
+  nav a+a{margin-left:0}
+  h1{font-size:clamp(2rem,9.4vw,2.85rem);max-width:17ch;margin:1.25rem 0 .48rem}
+  .headnotes{font-size:.94rem;margin-bottom:1.12rem}
+  .headnotes .references{margin-top:.42rem}
+  .figure-head{display:block}
+  .figure-head h2{margin-bottom:.45rem}
+  .figure-head label{justify-content:space-between;white-space:nowrap}
+  select{font-size:1rem;max-width:100%;padding-right:.6rem;flex:1;min-width:0}
+  .legend{font-size:.83rem;gap:0}
+  .key.self{width:100%;margin-bottom:.32rem}
+  .key{margin-right:.88rem}
+  figcaption button{margin-top:.32rem}
+  .resources a{margin-right:1rem}
+  .results{gap:.28rem;display:block}
+  .year{display:block;padding:1.2rem 0}
+  .year h3{font-size:1.22rem;margin-bottom:.6rem}
+  #research{font-size:1.02rem}
+  th,td{padding:.52rem .35rem;font-size:.88rem;overflow-wrap:anywhere}
+  #research p.figure{overflow:auto}
+  #research svg{min-width:620px;margin:.52rem 0}
+}
+@media print{
+  .controls,nav,.skip,footer,.references,figcaption p,.graph.narrow,#showResults{display:none!important}
+  .graph.wide{display:block;max-width:70%}
+  .wrap{width:100%}
+  h1{font-size:27pt;margin-top:1rem}
+  .year{break-inside:avoid;padding:10pt 0}
+  a{color:var(--pine)}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#works">Skip to the publication list</a>
+<div class="wrap">
+<header>
+<a class="identity" href="#research">
+<svg aria-hidden="true" viewBox="-152 -130 304 260"><g transform="skewX(-18) scale(1 .91)" fill="none"><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(-48) translate(-13.0 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(-43) translate(-11.5 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(-38) translate(-10.0 0)" stroke="#6B212C" stroke-width="1.65"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(-33) translate(-8.5 0)" stroke="#6B212C" stroke-width="1.65"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(-28) translate(-7.0 0)" stroke="#6B212C" stroke-width="1.65"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(-23) translate(-5.5 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(-18) translate(-4.0 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(-13) translate(-2.5 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(-8) translate(-1.0 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(-3) translate(0.5 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(2) translate(2.0 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(7) translate(3.5 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(12) translate(5.0 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(17) translate(6.5 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(22) translate(8.0 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(27) translate(9.5 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(32) translate(11.0 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(37) translate(12.5 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(42) translate(14.0 0)" stroke="#27363F" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="125" ry="57" transform="rotate(47) translate(15.5 0)" stroke="#27363F" stroke-width="1.05"/></g></svg>
+Sarthak Talukdar</a>
+<nav aria-label="Portfolio"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#collaborations">Collaborations</a><a href="https://github.com/sarthak-hep">GitHub</a></nav>
+</header>
+<main>
+<div id="publications">
+<h1>Publications <em>&amp;</em> collaborations</h1>
+<div class="headnotes">
+<p>Theoretical physics · King’s College London</p>
+<div class="references"><a href="https://inspirehep.net/authors/2750926">INSPIRE</a><a href="https://scholar.google.com/citations?user=TLcUncMAAAAJ&amp;hl=en">Google Scholar</a></div>
+</div>
+<figure id="collaborations">
+<div class="between figure-head">
+<h2>Co-author network</h2>
+<label class="controls">Filter by<select id="chooser" aria-controls="works"><option value="">All 7 co-authors</option>
+<option value="ananthanarayan">B. Ananthanarayan</option>
+<option value="bera">Souvik Bera</option>
+<option value="chakrabarty">Subhasish Chakrabarty</option>
+<option value="das">Souradeep Das</option>
+<option value="krishnan">Chethan Krishnan</option>
+<option value="lahiri">Amitabha Lahiri</option>
+<option value="sheikh">Suhas Sheikh</option>
+</select></label>
+</div>
+<svg xmlns="http://www.w3.org/2000/svg" class="graph wide" width="960" height="340" viewBox="0 0 960 340" role="group" aria-label="Sarthak Talukdar and 7 co-authors">
+<title>Co-authorship across the works listed below</title>
+<desc>Lines connect authors of the same work. Larger filled circles indicate two joint works, smaller open circles one. ST is Sarthak Talukdar.</desc>
+<rect width="960" height="340" fill="#DCE0E8"/>
+<line data-pair="ananthanarayan bera" x1="306" y1="48" x2="548" y2="51" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="ananthanarayan chakrabarty" x1="306" y1="48" x2="609" y2="227" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera chakrabarty" x1="548" y1="51" x2="609" y2="227" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera das" x1="548" y1="51" x2="215" y2="161" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera lahiri" x1="548" y1="51" x2="324" y2="268" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera sheikh" x1="548" y1="51" x2="488" y2="292" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera talukdar" x1="548" y1="51" x2="449" y2="153" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="chakrabarty das" x1="609" y1="227" x2="215" y2="161" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="chakrabarty lahiri" x1="609" y1="227" x2="324" y2="268" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="chakrabarty sheikh" x1="609" y1="227" x2="488" y2="292" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="chakrabarty talukdar" x1="609" y1="227" x2="449" y2="153" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="krishnan talukdar" x1="718" y1="137" x2="449" y2="153" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="ananthanarayan das" x1="306" y1="48" x2="215" y2="161" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="ananthanarayan lahiri" x1="306" y1="48" x2="324" y2="268" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="ananthanarayan sheikh" x1="306" y1="48" x2="488" y2="292" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="ananthanarayan talukdar" x1="306" y1="48" x2="449" y2="153" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="das lahiri" x1="215" y1="161" x2="324" y2="268" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="das sheikh" x1="215" y1="161" x2="488" y2="292" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="das talukdar" x1="215" y1="161" x2="449" y2="153" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="lahiri sheikh" x1="324" y1="268" x2="488" y2="292" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="lahiri talukdar" x1="324" y1="268" x2="449" y2="153" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="sheikh talukdar" x1="488" y1="292" x2="449" y2="153" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<g class="person" data-person="ananthanarayan" transform="translate(306 48)" role="button" tabindex="0" aria-label="B. Ananthanarayan, 2 joint works" aria-pressed="false">
+<circle class="halo" r="20" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="14" fill="#27363F" stroke="#27363F" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="19" fill="#27363F" text-anchor="end">
+<tspan x="-26" y="6">B. Ananthanarayan</tspan>
+</text>
+</g>
+<g class="person" data-person="bera" transform="translate(548 51)" role="button" tabindex="0" aria-label="Souvik Bera, 1 joint work" aria-pressed="false">
+<circle class="halo" r="16" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="10" fill="#DCE0E8" stroke="#685652" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="19" fill="#27363F" text-anchor="start">
+<tspan x="22" y="6">Souvik Bera</tspan>
+</text>
+</g>
+<g class="person" data-person="chakrabarty" transform="translate(609 227)" role="button" tabindex="0" aria-label="Subhasish Chakrabarty, 1 joint work" aria-pressed="false">
+<circle class="halo" r="16" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="10" fill="#DCE0E8" stroke="#685652" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="19" fill="#27363F" text-anchor="start">
+<tspan x="22" y="6">Subhasish Chakrabarty</tspan>
+</text>
+</g>
+<g class="person" data-person="das" transform="translate(215 161)" role="button" tabindex="0" aria-label="Souradeep Das, 2 joint works" aria-pressed="false">
+<circle class="halo" r="20" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="14" fill="#27363F" stroke="#27363F" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="19" fill="#27363F" text-anchor="end">
+<tspan x="-26" y="6">Souradeep Das</tspan>
+</text>
+</g>
+<g class="person" data-person="lahiri" transform="translate(324 268)" role="button" tabindex="0" aria-label="Amitabha Lahiri, 2 joint works" aria-pressed="false">
+<circle class="halo" r="20" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="14" fill="#27363F" stroke="#27363F" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="19" fill="#27363F" text-anchor="end">
+<tspan x="-26" y="6">Amitabha Lahiri</tspan>
+</text>
+</g>
+<g class="person" data-person="sheikh" transform="translate(488 292)" role="button" tabindex="0" aria-label="Suhas Sheikh, 2 joint works" aria-pressed="false">
+<circle class="halo" r="20" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="14" fill="#27363F" stroke="#27363F" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="19" fill="#27363F" text-anchor="start">
+<tspan x="26" y="6">Suhas Sheikh</tspan>
+</text>
+</g>
+<g class="person" data-person="krishnan" transform="translate(718 137)" role="button" tabindex="0" aria-label="Chethan Krishnan, 1 joint work" aria-pressed="false">
+<circle class="halo" r="16" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="10" fill="#DCE0E8" stroke="#685652" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="19" fill="#27363F" text-anchor="start">
+<tspan x="22" y="6">Chethan Krishnan</tspan>
+</text>
+</g>
+<g class="person" data-person="talukdar" transform="translate(449 153)" role="button" tabindex="0" aria-label="Show all works" aria-pressed="false">
+<circle class="halo" r="31" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0.62"/>
+<circle r="28" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle r="25" fill="#6B212C"/><text y="6" text-anchor="middle" font-family="Georgia, Times New Roman, DejaVu Serif, serif" font-size="21" fill="#FFFFFF">ST</text>
+</g>
+</svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" class="graph narrow" width="360" height="340" viewBox="0 0 360 340" role="group" aria-label="Sarthak Talukdar and 7 co-authors">
+<title>Co-authorship across the works listed below</title>
+<desc>Lines connect authors of the same work. Larger filled circles indicate two joint works, smaller open circles one. ST is Sarthak Talukdar.</desc>
+<rect width="360" height="340" fill="#DCE0E8"/>
+<line data-pair="ananthanarayan bera" x1="155" y1="36" x2="232" y2="62" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="ananthanarayan chakrabarty" x1="155" y1="36" x2="243" y2="226" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera chakrabarty" x1="232" y1="62" x2="243" y2="226" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera das" x1="232" y1="62" x2="118" y2="136" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera lahiri" x1="232" y1="62" x2="132" y2="261" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera sheikh" x1="232" y1="62" x2="210" y2="301" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera talukdar" x1="232" y1="62" x2="184" y2="166" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="chakrabarty das" x1="243" y1="226" x2="118" y2="136" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="chakrabarty lahiri" x1="243" y1="226" x2="132" y2="261" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="chakrabarty sheikh" x1="243" y1="226" x2="210" y2="301" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="chakrabarty talukdar" x1="243" y1="226" x2="184" y2="166" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="krishnan talukdar" x1="265" y1="137" x2="184" y2="166" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="ananthanarayan das" x1="155" y1="36" x2="118" y2="136" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="ananthanarayan lahiri" x1="155" y1="36" x2="132" y2="261" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="ananthanarayan sheikh" x1="155" y1="36" x2="210" y2="301" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="ananthanarayan talukdar" x1="155" y1="36" x2="184" y2="166" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="das lahiri" x1="118" y1="136" x2="132" y2="261" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="das sheikh" x1="118" y1="136" x2="210" y2="301" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="das talukdar" x1="118" y1="136" x2="184" y2="166" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="lahiri sheikh" x1="132" y1="261" x2="210" y2="301" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="lahiri talukdar" x1="132" y1="261" x2="184" y2="166" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="sheikh talukdar" x1="210" y1="301" x2="184" y2="166" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<g class="person" data-person="ananthanarayan" transform="translate(155 36)" role="button" tabindex="0" aria-label="B. Ananthanarayan, 2 joint works" aria-pressed="false">
+<circle class="halo" r="16" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="10" fill="#27363F" stroke="#27363F" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="end">
+<tspan x="-17" y="-3">B.</tspan>
+<tspan x="-17" y="13">Ananthanarayan</tspan>
+</text>
+</g>
+<g class="person" data-person="bera" transform="translate(232 62)" role="button" tabindex="0" aria-label="Souvik Bera, 1 joint work" aria-pressed="false">
+<circle class="halo" r="13" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="7" fill="#DCE0E8" stroke="#685652" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="start">
+<tspan x="14" y="-3">Souvik</tspan>
+<tspan x="14" y="13">Bera</tspan>
+</text>
+</g>
+<g class="person" data-person="chakrabarty" transform="translate(243 226)" role="button" tabindex="0" aria-label="Subhasish Chakrabarty, 1 joint work" aria-pressed="false">
+<circle class="halo" r="13" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="7" fill="#DCE0E8" stroke="#685652" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="start">
+<tspan x="14" y="-3">Subhasish</tspan>
+<tspan x="14" y="13">Chakrabarty</tspan>
+</text>
+</g>
+<g class="person" data-person="das" transform="translate(118 136)" role="button" tabindex="0" aria-label="Souradeep Das, 2 joint works" aria-pressed="false">
+<circle class="halo" r="16" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="10" fill="#27363F" stroke="#27363F" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="end">
+<tspan x="-17" y="-3">Souradeep</tspan>
+<tspan x="-17" y="13">Das</tspan>
+</text>
+</g>
+<g class="person" data-person="lahiri" transform="translate(132 261)" role="button" tabindex="0" aria-label="Amitabha Lahiri, 2 joint works" aria-pressed="false">
+<circle class="halo" r="16" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="10" fill="#27363F" stroke="#27363F" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="end">
+<tspan x="-17" y="-3">Amitabha</tspan>
+<tspan x="-17" y="13">Lahiri</tspan>
+</text>
+</g>
+<g class="person" data-person="sheikh" transform="translate(210 301)" role="button" tabindex="0" aria-label="Suhas Sheikh, 2 joint works" aria-pressed="false">
+<circle class="halo" r="16" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="10" fill="#27363F" stroke="#27363F" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="start">
+<tspan x="17" y="-3">Suhas</tspan>
+<tspan x="17" y="13">Sheikh</tspan>
+</text>
+</g>
+<g class="person" data-person="krishnan" transform="translate(265 137)" role="button" tabindex="0" aria-label="Chethan Krishnan, 1 joint work" aria-pressed="false">
+<circle class="halo" r="13" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="7" fill="#DCE0E8" stroke="#685652" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="start">
+<tspan x="14" y="-3">Chethan</tspan>
+<tspan x="14" y="13">Krishnan</tspan>
+</text>
+</g>
+<g class="person" data-person="talukdar" transform="translate(184 166)" role="button" tabindex="0" aria-label="Show all works" aria-pressed="false">
+<circle class="halo" r="25" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0.62"/>
+<circle r="22" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle r="19" fill="#6B212C"/><text y="6" text-anchor="middle" font-family="Georgia, Times New Roman, DejaVu Serif, serif" font-size="17" fill="#FFFFFF">ST</text>
+</g>
+</svg>
+
+<figcaption>
+<div class="between"><div class="legend"><span class="key self">ST · Sarthak Talukdar</span><span class="key">One joint work</span><span class="key double">Two joint works</span></div>
+<button class="controls" id="reset" type="button" disabled>Reset map</button></div>
+<p>Lines connect authors who published together. <span id="tip">Select a name to see our joint work, or drag a circle to move it.</span><button id="showResults" hidden type="button"></button></p>
+</figcaption>
+</figure>
+<section id="works" aria-labelledby="heading">
+<div class="between results"><h2 id="heading" tabindex="-1">Publications and preprints</h2>
+<p id="status" role="status" aria-live="polite">4 works</p></div>
+<section class="year"><h3>2026</h3><div>
+<article id="topology" data-by="ananthanarayan bera chakrabarty das lahiri sheikh talukdar"><h4><a href="https://arxiv.org/abs/2608.23266">Elements of Topology, Differential Geometry and General Relativity for Physicists: A Mathematica-based Tutorial Approach</a></h4>
+<p class="authors"><a class="by" href="#author-ananthanarayan" data-author="ananthanarayan">B. Ananthanarayan</a>, <a class="by" href="#author-bera" data-author="bera">Souvik Bera</a>, <a class="by" href="#author-chakrabarty" data-author="chakrabarty">Subhasish Chakrabarty</a>, <a class="by" href="#author-das" data-author="das">Souradeep Das</a>, <a class="by" href="#author-lahiri" data-author="lahiri">Amitabha Lahiri</a>, <a class="by" href="#author-sheikh" data-author="sheikh">Suhas Sheikh</a> and <strong>Sarthak Talukdar</strong></p>
+<p class="venue">Book preprint</p>
+<p class="resources"><a href="https://arxiv.org/abs/2608.23266">arXiv:2608.23266</a> <a href="https://github.com/sarthak-hep/sarthak-hep/blob/main/docs/book.md#chapter-guide">Companion notebooks</a></p></article>
+</div></section>
+<section class="year"><h3>2025</h3><div>
+<article id="fzz" data-by="krishnan talukdar"><h4><a href="https://doi.org/10.1007/JHEP01%282025%29177">A Vestige of FZZ Duality in Higher Dimensions</a></h4>
+<p class="authors"><a class="by" href="#author-krishnan" data-author="krishnan">Chethan Krishnan</a> and <strong>Sarthak Talukdar</strong></p>
+<p class="venue"><cite>Journal of High Energy Physics</cite> 01, 177</p>
+<p class="resources"><a href="https://doi.org/10.1007/JHEP01%282025%29177">DOI</a> <a href="https://arxiv.org/abs/2411.16669">arXiv:2411.16669</a></p></article>
+</div></section>
+<section class="year"><h3>2024</h3><div>
+<article id="group-theory" data-by="ananthanarayan das lahiri sheikh talukdar"><h4><a href="https://doi.org/10.1140/epjs/s11734-024-01245-9">Group Theory in Physics: An Introduction with Mathematica</a></h4>
+<p class="authors"><a class="by" href="#author-ananthanarayan" data-author="ananthanarayan">B. Ananthanarayan</a>, <a class="by" href="#author-das" data-author="das">Souradeep Das</a>, <a class="by" href="#author-lahiri" data-author="lahiri">Amitabha Lahiri</a>, <a class="by" href="#author-sheikh" data-author="sheikh">Suhas Sheikh</a> and <strong>Sarthak Talukdar</strong></p>
+<p class="venue"><cite>The European Physical Journal Special Topics</cite> 233, 1443–1513</p>
+<p class="resources"><a href="https://doi.org/10.1140/epjs/s11734-024-01245-9">DOI</a> <a href="https://arxiv.org/abs/2408.01441">arXiv:2408.01441</a> <a href="https://github.com/iisc-ug-20/Group_Theory_for_Mathematica">Companion notebooks</a></p></article>
+</div></section>
+<section class="year"><h3>2023</h3><div>
+<article id="information" data-by="talukdar"><h4><a href="https://www.journalofyoungphysicists.org/post/an-excursion-to-the-information-paradox">An Excursion to the Information Paradox</a></h4>
+<p class="authors"><strong>Sarthak Talukdar</strong></p>
+<p class="venue"><cite>The Journal of Young Physicists</cite> 9 November 2023</p>
+<p class="resources"><a href="https://www.journalofyoungphysicists.org/post/an-excursion-to-the-information-paradox">Read article</a></p></article>
+</div></section>
+</section>
+</div>
+<div id="research">
+<h1>Research</h1>
+<p><strong>Sarthak Talukdar</strong> · PhD candidate in theoretical physics, Department of Mathematics, <a href="https://www.kcl.ac.uk/people/sarthak-talukdar">King’s College London</a></p>
+<p>I work on supersymmetric defects, conformal field theory and holography. My PhD supervisor is Nadav Drukker. I also study how AI systems choose and verify calculations, using examples from my own research where the consequences of a choice can be computed exactly.</p>
+<p><a href="#ai-for-science">AI for science</a> · <a href="#wilson-surfaces-and-conformal-bootstrap">Wilson surfaces</a> · <a href="#weight-shifting-operators">Weight shifting</a> · <a href="#winding-strings-and-black-hole-entropy">Black holes</a> · <a href="#books-and-teaching">Books and teaching</a></p>
+<h2 id="ai-for-science">AI for science</h2>
+<p><a name="evaluating-ai-as-a-scientific-reviewer"></a></p>
+<h3 id="which-calculation-should-come-next">Which calculation should come next?</h3>
+<p>During my PhD I found families of four-point functions that passed the same symmetry tests. To tell them apart, I needed an observable on which they disagreed. This raised a question about the work I was delegating to AI. <strong>If I give a model the freedom to choose its next calculation, what constitutes a good choice?</strong></p>
+<p>Consider five unknown coefficients and four known shifts in the spectrum of a Wilson surface. I want to predict a fifth shift, <i>γ</i><sub>2,4</sub>, which I cannot measure directly. There are four possible additional inputs. Each would determine the target exactly. Their sensitivity to error is markedly different.</p>
+<p class="figure"><a href="https://github.com/sarthak-hep/PhD-Upgrade/tree/main/verification/selection/#the-fifth-measurement"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 312" width="960" height="312" role="img" aria-labelledby="gain-title gain-desc">
+  <gain-title id="gain-title">Error amplification in the reconstruction of the chiral shift at (2,4)</title>
+  <gain-desc id="gain-desc">The four known shifts have weights (3,3), (4,4), (5,5) and (6,6). Adding (3,5) gives an error multiplier of 1.93, (4,6) gives 2.50, (2,6) gives 3.90 and (2,2) gives 36,489,253.08. Multipliers assume equal absolute errors with arbitrary signs.</desc>
+  <rect width="960" height="312" rx="6" fill="#DCE0E8"/>
+  <g font-family="Arial, Helvetica, DejaVu Sans, sans-serif" fill="#27363F">
+    <text x="32" y="41" font-size="20" font-weight="600">Fifth input</text>
+    <text x="192" y="41" font-size="20" font-weight="600">Error amplification</text>
+    <text x="927" y="41" text-anchor="end" fill="#27363F" font-size="17">Logarithmic scale</text>
+    <path d="M32 60 H928" fill="none" stroke="#8EA1AE"/>
+    <path d="M192 73 V259" stroke="#8EA1AE" fill="none" stroke-dasharray="2 5" stroke-opacity="0.88"/>
+    <text x="192" y="284" font-size="16" fill="#685652" text-anchor="middle">1</text>
+    <path d="M262 73 V259" stroke="#8EA1AE" fill="none" stroke-dasharray="2 5" stroke-opacity="0.88"/>
+    <path d="M332 73 V259" stroke="#8EA1AE" fill="none" stroke-dasharray="2 5" stroke-opacity="0.88"/>
+    <text x="332" y="284" font-size="16" fill="#685652" text-anchor="middle">100</text>
+    <path d="M402 73 V259" stroke="#8EA1AE" fill="none" stroke-dasharray="2 5" stroke-opacity="0.88"/>
+    <path d="M472 73 V259" stroke="#8EA1AE" fill="none" stroke-dasharray="2 5" stroke-opacity="0.88"/>
+    <text x="472" y="284" font-size="16" fill="#685652" text-anchor="middle">10,000</text>
+    <path d="M542 73 V259" stroke="#8EA1AE" fill="none" stroke-dasharray="2 5" stroke-opacity="0.88"/>
+    <path d="M612 73 V259" stroke="#8EA1AE" fill="none" stroke-dasharray="2 5" stroke-opacity="0.88"/>
+    <text x="612" y="284" font-size="16" fill="#685652" text-anchor="middle">1M</text>
+    <path d="M682 73 V259" stroke="#8EA1AE" fill="none" stroke-dasharray="2 5" stroke-opacity="0.88"/>
+    <path d="M752 73 V259" stroke="#8EA1AE" fill="none" stroke-dasharray="2 5" stroke-opacity="0.88"/>
+    <text x="752" y="284" font-size="16" fill="#685652" text-anchor="middle">100M</text>
+    <text x="32" y="100" font-size="23" font-family="DejaVu Serif, Georgia, serif" fill="#6B212C">γ<tspan dy="5" font-size="17">3,5</tspan></text>
+    <path d="M192 94 H211.983" fill="none" stroke="#6B212C" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="211.983" cy="94" r="6.5" fill="#6B212C"/>
+    <text x="927" y="101" fill="#6B212C" font-weight="700" font-size="21" text-anchor="end" font-family="DejaVu Sans Mono, monospace">1.93×</text>
+    <text x="32" y="149" font-size="23" font-family="DejaVu Serif, Georgia, serif" fill="#27363F">γ<tspan dy="5" font-size="17">4,6</tspan></text>
+    <path d="M192 143 H219.834" fill="none" stroke="#27363F" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="219.834" cy="143" r="6.5" fill="#27363F"/>
+    <text x="927" y="150" fill="#27363F" font-size="21" text-anchor="end" font-family="DejaVu Sans Mono, monospace">2.50×</text>
+    <text x="32" y="198" font-size="23" font-family="DejaVu Serif, Georgia, serif" fill="#27363F">γ<tspan dy="5" font-size="17">2,6</tspan></text>
+    <path d="M192 192 H233.363" fill="none" stroke="#27363F" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="233.363" cy="192" r="6.5" fill="#27363F"/>
+    <text x="927" y="199" fill="#27363F" font-size="21" text-anchor="end" font-family="DejaVu Sans Mono, monospace">3.90×</text>
+    <text x="32" y="247" font-size="23" font-family="DejaVu Serif, Georgia, serif" fill="#685652">γ<tspan dy="5" font-size="17">2,2</tspan></text>
+    <path d="M192 241 H721.352" fill="none" stroke="#685652" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="721.352" cy="241" r="6.5" fill="#685652"/>
+    <text x="927" y="248" fill="#685652" font-size="21" text-anchor="end" font-family="DejaVu Sans Mono, monospace">36,489,253×</text>
+  </g>
+</svg></a></p>
+<p><em>The four known shifts are the diagonal entries from (3,3) to (6,6). The calculation assumes equal absolute error bounds and allows every combination of signs. Each multiplier gives the largest possible error in the target per unit of input error.</em></p>
+<p>The <a href="https://github.com/sarthak-hep/PhD-Upgrade/tree/main/verification/selection/#model-results">development experiment</a> gave an AI assistant 18 such decisions in two presentation orders. Without calculation tools, it selected the least sensitive input in 18 and 15 cases. With Python, it did so in all 18 cases in each order. Four sessions on one matrix leave the effect of tool access open. The <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/verification/selection/trials/by_case.csv">case records</a> show exactly which choices changed and by how much.</p>
+<p><a href="https://github.com/sarthak-hep/PhD-Upgrade/tree/main/verification/selection/#reproduce-the-calculation">Run the evaluation</a> · <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/verification/selection/responses.csv">Inspect the inputs</a> · <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/verification/selection/evaluate.py">Read the scoring code</a></p>
+<h3 id="what-does-a-passing-scientific-check-establish">What does a passing scientific check establish?</h3>
+<p>A second problem arises even with perfect arithmetic. Suppose an OPE coefficient distinguishes two candidates. A measurement rules out one of them. Does it determine the target? In this <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/verification/one_check.ipynb">worked notebook</a>, a third candidate agrees with every revealed value and changes <i>γ</i><sub>2,4</sub> from zero to one. The <a href="https://github.com/sarthak-hep/PhD-Upgrade/tree/main/tower-and-anomaly/#how-many-ope-entries-fix-the-answer">finite calculation</a> also identifies when the data are sufficient.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Scientific judgement</th>
+<th>Evidence to inspect</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Can the test detect the proposed error?</td>
+<td><a href="https://github.com/sarthak-hep/PhD-Upgrade/tree/main/verification/#one-error-two-checks">Dropping two derivatives</a> preserves a dimension shift and changes an OPE coefficient.</td>
+</tr>
+<tr class="even">
+<td>Did a symbolic failure expose a physical inconsistency?</td>
+<td><a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/docs/monodromy.md">Two apparent monodromy failures</a> disappear after applying a dilogarithm identity on the stated branch.</td>
+</tr>
+<tr class="odd">
+<td>Does an explicit request for a counterexample improve review?</td>
+<td><a href="https://github.com/sarthak-hep/PhD-Upgrade/tree/main/verification/#results">Both prompts reached the ceiling</a> in a small pilot. The <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/verification/study-design.md">proposed study</a> separates the choice of evidence from its interpretation.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="scientific-epistemology-in-ai-assisted-research">Scientific epistemology in AI-assisted research</h3>
+<p>I distinguish a check that confirms consistency, a check that eliminates a particular rival and evidence that fixes a prediction across every allowed alternative. Which of these is needed depends on the claim. The <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/verification/research.md">research note</a> connects this distinction to severe testing, experimental design and AI governance. It also sets out a <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/verification/study-design.md#testing-a-review-policy">review protocol</a> for testing whether a short record of the calculation helps another scientist spot an overclaim.</p>
+<h2 id="wilson-surfaces-and-conformal-bootstrap">Wilson surfaces and conformal bootstrap</h2>
+<p class="figure"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 239" width="1080" height="239" role="img" aria-labelledby="channels-fig-title channels-fig-desc">
+  <title id="channels-fig-title">Three pairings of four insertions</title>
+  <desc id="channels-fig-desc">The same four marked points are paired as 12 with 34, 13 with 24, or 14 with 23. A line crossing does not represent a vertex.</desc>
+  <rect x="0" y="0" width="1080" height="239" rx="6" fill="#DCE0E8"/>
+  <g font-family="Arial, Helvetica, DejaVu Sans, sans-serif" fill="#27363F" text-anchor="middle">
+    <path d="M101 48h158v104h-158z" fill="none" stroke="#8EA1AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 8"/>
+    <path d="M101 48L259 48" fill="none" stroke="#27363F" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M259 152L101 152" fill="none" stroke="#6B212C" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="101" cy="48" r="17" fill="#27363F"/>
+    <text x="101" y="54" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">1</text>
+    <circle cx="259" cy="48" r="17" fill="#27363F"/>
+    <text x="259" y="54" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">2</text>
+    <circle cx="259" cy="152" r="17" fill="#6B212C"/>
+    <text x="259" y="158" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">3</text>
+    <circle cx="101" cy="152" r="17" fill="#6B212C"/>
+    <text x="101" y="158" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">4</text>
+    <text x="180" y="211" font-family="Georgia, DejaVu Serif, serif" font-size="24" fill="#27363F" font-weight="500" letter-spacing="1">(12)  ·  (34)</text>
+    <path d="M360 30v178" fill="none" stroke="#8EA1AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M461 48h158v104h-158z" fill="none" stroke="#8EA1AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 8"/>
+    <path d="M461 48L619 152" fill="none" stroke="#27363F" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M619 48L461 152" fill="none" stroke="#DCE0E8" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M619 48L461 152" fill="none" stroke="#6B212C" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="461" cy="48" r="17" fill="#27363F"/>
+    <text x="461" y="54" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">1</text>
+    <circle cx="619" cy="48" r="17" fill="#6B212C"/>
+    <text x="619" y="54" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">2</text>
+    <circle cx="619" cy="152" r="17" fill="#27363F"/>
+    <text x="619" y="158" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">3</text>
+    <circle cx="461" cy="152" r="17" fill="#6B212C"/>
+    <text x="461" y="158" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">4</text>
+    <text x="540" y="211" font-family="Georgia, DejaVu Serif, serif" font-size="24" fill="#27363F" font-weight="500" letter-spacing="1">(13)  ·  (24)</text>
+    <path d="M720 30v178" fill="none" stroke="#8EA1AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M821 48h158v104h-158z" fill="none" stroke="#8EA1AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 8"/>
+    <path d="M821 48L821 152" fill="none" stroke="#27363F" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M979 48L979 152" fill="none" stroke="#6B212C" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="821" cy="48" r="17" fill="#27363F"/>
+    <text x="821" y="54" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">1</text>
+    <circle cx="979" cy="48" r="17" fill="#6B212C"/>
+    <text x="979" y="54" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">2</text>
+    <circle cx="979" cy="152" r="17" fill="#6B212C"/>
+    <text x="979" y="158" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">3</text>
+    <circle cx="821" cy="152" r="17" fill="#27363F"/>
+    <text x="821" y="158" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">4</text>
+    <text x="900" y="211" font-family="Georgia, DejaVu Serif, serif" font-size="24" fill="#27363F" font-weight="500" letter-spacing="1">(14)  ·  (23)</text>
+  </g>
+</svg></p>
+<p>For my PhD I study a two-dimensional defect in the six-dimensional (2,0) theory. A local rotation of its internal orientation inserts a tilt operator. The four-point function of these operators can be calculated from a membrane action or reconstructed by comparing the three expansions above.</p>
+<p>I built an analytic superspace framework in Mathematica, derived the superconformal blocks and used invariant theory to organise solutions of crossing and braiding. Short-distance data and an integrated constraint recovered the leading membrane answer. Allowing more singular terms exposed a tower of candidate corrections.</p>
+<p>At one loop I returned to the Ward identity when the interaction terms suggested by AI proved difficult to verify. The exchange-odd part of the correlator reduced the problem to two Witten diagrams. I then used AI to implement the action and its perturbative expansion. The <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/one-loop%20crossing.nb">public crossing notebook</a> ends at 42 equations. The <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/README.md#7-rethinking-the-one-loop-calculation">research narrative</a> distinguishes this calculation from later work on the diagrams and operator mixing.</p>
+<p><a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/README.md#background">Follow all eight steps</a> · <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/README.md#notebook-guide">Ten annotated notebooks</a> · <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/README.md#ai-interventions">AI interventions by step</a></p>
+<h3 id="ward-identities-on-a-surface-defect">Ward identities on a surface defect</h3>
+<p>The two membrane interactions <a href="https://github.com/sarthak-hep/PhD-Upgrade/tree/main/surface-defect-ward/#testing-the-cancellation-between-brane-interactions">fail a Ward identity separately</a>. Across three test points the residual for their sum falls below 2 × 10<sup>−37</sup> in the stated units. This checks the relative coefficient. Multiplying both terms by a common factor preserves the identity.</p>
+<h3 id="towers-of-solutions-and-the-defect-anomaly">Towers of solutions and the defect anomaly</h3>
+<p>The integrated anomaly separates two solutions with the same leading short-distance coefficient. In the seven-function basis, the Barnes calculation leaves five directions free. The <a href="https://github.com/sarthak-hep/PhD-Upgrade/tree/main/tower-and-anomaly/#an-exact-example">calculation notes</a> record a discrepancy with a second formula. A separate <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/tower-and-anomaly/check_ope.py">Python implementation</a> recovers 29 operator data entries for each of six columns in the Mathematica calculation through degree six in both variables.</p>
+<h3 id="weight-shifting-operators">Weight-shifting operators</h3>
+<p>Can I change the external fields of a superconformal block while keeping the exchanged representation fixed? I adapted a <a href="https://arxiv.org/abs/2506.08682">construction for unitary supergroups</a> to orthosymplectic symmetry and worked with AI to implement covariance tests. Changing one coefficient breaks covariance in three of four tensor examples. The fourth projection removes the term that was changed.</p>
+<p><a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/weight-shifting/ws_lectures.pdf">Lecture notes (PDF)</a> · <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/weight-shifting/lecture_notes_source/ws_lectures.tex">LaTeX source</a> · <a href="https://github.com/sarthak-hep/PhD-Upgrade/tree/main/weight-shifting/#test-what-happens-when-a-coefficient-is-wrong">Reproduce the four tests</a> · <a href="https://github.com/sarthak-hep/PhD-Upgrade/tree/main/weight-shifting/code/">Python and Wolfram Language</a></p>
+<h2 id="winding-strings-and-black-hole-entropy">Winding strings and black hole entropy</h2>
+<p>In <a href="https://arxiv.org/abs/2411.16669"><em>A Vestige of FZZ Duality in Higher Dimensions</em></a>, Chethan Krishnan and I reduced the dilaton and winding equations to a first-order system. In the low-temperature limit, a winding condensate at its critical amplitude reproduces the entropy of a four-dimensional Schwarzschild black hole.</p>
+<h2 id="books-and-teaching">Books and teaching</h2>
+<h3 id="topology-geometry-and-relativity-in-mathematica"><a href="https://github.com/sarthak-hep/DiffGeo_Topology_in_Mathematica">Topology, geometry and relativity in Mathematica</a></h3>
+<p class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hopf-title hopf-desc" width="1080" height="239" viewBox="0 0 1080 239">
+  <hopf-title id="hopf-title">Circles in the Hopf fibration</title>
+  <hopf-desc id="hopf-desc">One fibre, two fibres linked once, and ten pairwise linked fibres. The curves are stereographic projections of circles on the unit three-sphere.</desc>
+  <rect width="1080" height="239" rx="6" fill="#DCE0E8"/>
+  <path d="M360 30v178 M720 30v178" stroke="#8EA1AE" stroke-width="1.5"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="5.5">
+    <path stroke="#27363F" d="M115.42 124.93C129.58 149.14 154.98 165.62 182.04 168.16"/>
+    <path stroke="#27363F" d="M113.38 50.77C100.48 72.45 101.26 100.72 115.42 124.93"/>
+    <path stroke="#27363F" d="M182.04 168.16C209.10 170.70 233.72 158.91 246.62 137.23"/>
+    <path stroke="#27363F" d="M177.96 19.84C150.90 17.30 126.28 29.09 113.38 50.77"/>
+    <path stroke="#27363F" d="M246.62 137.23C259.52 115.55 258.74 87.28 244.58 63.07"/>
+    <path stroke="#27363F" d="M244.58 63.07C230.42 38.86 205.02 22.38 177.96 19.84"/>
+  </g>
+  <text x="180" y="211" fill="#27363F" font-family="Georgia, DejaVu Serif, serif" font-size="23" font-weight="400" text-anchor="middle">One fibre</text>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M441.80 67.15C453.49 59.89 466.65 54.52 479.95 51.57"/>
+    <path stroke="#6B212C" d="M441.80 67.15C453.49 59.89 466.65 54.52 479.95 51.57"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M413.33 92.93C420.29 83.30 430.11 74.41 441.80 67.15"/>
+    <path stroke="#6B212C" d="M413.33 92.93C420.29 83.30 430.11 74.41 441.80 67.15"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M479.95 51.57C493.25 48.62 506.21 48.19 517.55 50.34"/>
+    <path stroke="#6B212C" d="M479.95 51.57C493.25 48.62 506.21 48.19 517.55 50.34"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M402.16 121.98C402.52 112.57 406.37 102.55 413.33 92.93"/>
+    <path stroke="#6B212C" d="M402.16 121.98C402.52 112.57 406.37 102.55 413.33 92.93"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M517.55 50.34C528.89 52.49 538.19 57.14 544.53 63.81"/>
+    <path stroke="#6B212C" d="M517.55 50.34C528.89 52.49 538.19 57.14 544.53 63.81"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M411.29 146.53C404.95 139.85 401.80 131.39 402.16 121.98"/>
+    <path stroke="#6B212C" d="M411.29 146.53C404.95 139.85 401.80 131.39 402.16 121.98"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M544.53 63.81C550.87 70.48 554.02 78.95 553.66 88.36"/>
+    <path stroke="#6B212C" d="M544.53 63.81C550.87 70.48 554.02 78.95 553.66 88.36"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M537.51 124.93C544.47 136.83 554.29 147.09 565.98 154.67"/>
+    <path stroke="#27363F" d="M537.51 124.93C544.47 136.83 554.29 147.09 565.98 154.67"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M565.98 154.67C577.68 162.26 590.83 166.92 604.13 168.16"/>
+    <path stroke="#27363F" d="M565.98 154.67C577.68 162.26 590.83 166.92 604.13 168.16"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M526.34 86.90C526.70 99.92 530.55 113.03 537.51 124.93"/>
+    <path stroke="#27363F" d="M526.34 86.90C526.70 99.92 530.55 113.03 537.51 124.93"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M604.13 168.16C617.43 169.41 630.40 167.21 641.73 161.78"/>
+    <path stroke="#27363F" d="M604.13 168.16C617.43 169.41 630.40 167.21 641.73 161.78"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M438.27 159.99C426.93 157.84 417.63 153.20 411.29 146.53"/>
+    <path stroke="#6B212C" d="M438.27 159.99C426.93 157.84 417.63 153.20 411.29 146.53"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M535.47 50.77C529.13 61.42 525.98 73.88 526.34 86.90"/>
+    <path stroke="#27363F" d="M535.47 50.77C529.13 61.42 525.98 73.88 526.34 86.90"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M553.66 88.36C553.30 97.77 549.45 107.79 542.49 117.41"/>
+    <path stroke="#6B212C" d="M553.66 88.36C553.30 97.77 549.45 107.79 542.49 117.41"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M641.73 161.78C653.07 156.35 662.37 147.88 668.71 137.23"/>
+    <path stroke="#27363F" d="M641.73 161.78C653.07 156.35 662.37 147.88 668.71 137.23"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M562.45 26.22C551.11 31.65 541.81 40.12 535.47 50.77"/>
+    <path stroke="#27363F" d="M562.45 26.22C551.11 31.65 541.81 40.12 535.47 50.77"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M475.87 158.77C462.57 161.72 449.60 162.14 438.27 159.99"/>
+    <path stroke="#6B212C" d="M475.87 158.77C462.57 161.72 449.60 162.14 438.27 159.99"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M542.49 117.41C535.53 127.03 525.71 135.92 514.02 143.18"/>
+    <path stroke="#6B212C" d="M542.49 117.41C535.53 127.03 525.71 135.92 514.02 143.18"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M514.02 143.18C502.32 150.44 489.17 155.82 475.87 158.77"/>
+    <path stroke="#6B212C" d="M514.02 143.18C502.32 150.44 489.17 155.82 475.87 158.77"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M668.71 137.23C675.05 126.58 678.20 114.12 677.84 101.10"/>
+    <path stroke="#27363F" d="M668.71 137.23C675.05 126.58 678.20 114.12 677.84 101.10"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M600.05 19.84C586.75 18.59 573.79 20.79 562.45 26.22"/>
+    <path stroke="#27363F" d="M600.05 19.84C586.75 18.59 573.79 20.79 562.45 26.22"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M677.84 101.10C677.48 88.08 673.63 74.97 666.67 63.07"/>
+    <path stroke="#27363F" d="M677.84 101.10C677.48 88.08 673.63 74.97 666.67 63.07"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M638.20 33.33C626.51 25.74 613.35 21.08 600.05 19.84"/>
+    <path stroke="#27363F" d="M638.20 33.33C626.51 25.74 613.35 21.08 600.05 19.84"/>
+    <path stroke="#DCE0E8" stroke-width="10.0" stroke-linecap="butt" d="M666.67 63.07C659.71 51.17 649.89 40.91 638.20 33.33"/>
+    <path stroke="#27363F" d="M666.67 63.07C659.71 51.17 649.89 40.91 638.20 33.33"/>
+  </g>
+  <text x="540" y="211" fill="#27363F" font-family="Georgia, DejaVu Serif, serif" font-size="23" font-weight="400" text-anchor="middle">Two linked fibres</text>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.1">
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M913.52 114.81C917.07 109.13 920.45 103.39 923.58 97.75"/>
+    <path stroke="#27363F" d="M913.52 114.81C917.07 109.13 920.45 103.39 923.58 97.75"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M902.66 131.28C906.33 126.03 909.98 120.48 913.52 114.81"/>
+    <path stroke="#27363F" d="M902.66 131.28C906.33 126.03 909.98 120.48 913.52 114.81"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M923.58 97.75C926.71 92.11 929.56 86.64 932.03 81.49"/>
+    <path stroke="#27363F" d="M923.58 97.75C926.71 92.11 929.56 86.64 932.03 81.49"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M891.88 145.82C895.37 141.42 899.00 136.53 902.66 131.28"/>
+    <path stroke="#27363F" d="M891.88 145.82C895.37 141.42 899.00 136.53 902.66 131.28"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M847.84 95.64C852.14 90.55 856.70 85.62 861.38 81.00"/>
+    <path stroke="#6B212C" d="M847.84 95.64C852.14 90.55 856.70 85.62 861.38 81.00"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M835.96 111.07C839.54 105.92 843.54 100.72 847.84 95.64"/>
+    <path stroke="#6B212C" d="M835.96 111.07C839.54 105.92 843.54 100.72 847.84 95.64"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M861.38 81.00C866.06 76.38 870.82 72.13 875.50 68.35"/>
+    <path stroke="#6B212C" d="M861.38 81.00C866.06 76.38 870.82 72.13 875.50 68.35"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M932.03 81.49C934.49 76.34 936.56 71.58 938.17 67.34"/>
+    <path stroke="#27363F" d="M932.03 81.49C934.49 76.34 936.56 71.58 938.17 67.34"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M882.05 157.27C885.08 154.08 888.39 150.22 891.88 145.82"/>
+    <path stroke="#27363F" d="M882.05 157.27C885.08 154.08 888.39 150.22 891.88 145.82"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M826.72 126.05C829.28 121.26 832.39 116.21 835.96 111.07"/>
+    <path stroke="#6B212C" d="M826.72 126.05C829.28 121.26 832.39 116.21 835.96 111.07"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M875.50 68.35C880.18 64.58 884.74 61.33 889.04 58.71"/>
+    <path stroke="#6B212C" d="M875.50 68.35C880.18 64.58 884.74 61.33 889.04 58.71"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M966.01 141.54C970.32 136.56 974.22 131.10 977.59 125.33"/>
+    <path stroke="#685652" d="M966.01 141.54C970.32 136.56 974.22 131.10 977.59 125.33"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M977.59 125.33C980.96 119.56 983.77 113.54 985.92 107.44"/>
+    <path stroke="#685652" d="M977.59 125.33C980.96 119.56 983.77 113.54 985.92 107.44"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M938.17 67.34C939.77 63.10 940.90 59.43 941.51 56.45"/>
+    <path stroke="#27363F" d="M938.17 67.34C939.77 63.10 940.90 59.43 941.51 56.45"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M820.85 139.36C822.19 135.32 824.16 130.83 826.72 126.05"/>
+    <path stroke="#6B212C" d="M820.85 139.36C822.19 135.32 824.16 130.83 826.72 126.05"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M952.10 154.74C957.01 150.96 961.69 146.51 966.01 141.54"/>
+    <path stroke="#685652" d="M952.10 154.74C957.01 150.96 961.69 146.51 966.01 141.54"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M873.96 164.69C876.29 162.96 879.01 160.46 882.05 157.27"/>
+    <path stroke="#27363F" d="M873.96 164.69C876.29 162.96 879.01 160.46 882.05 157.27"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M985.92 107.44C988.08 101.35 989.56 95.24 990.32 89.32"/>
+    <path stroke="#685652" d="M985.92 107.44C988.08 101.35 989.56 95.24 990.32 89.32"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M889.04 58.71C893.34 56.09 897.34 54.12 900.92 52.86"/>
+    <path stroke="#6B212C" d="M889.04 58.71C893.34 56.09 897.34 54.12 900.92 52.86"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M937.01 163.87C942.12 161.60 947.20 158.52 952.10 154.74"/>
+    <path stroke="#685652" d="M937.01 163.87C942.12 161.60 947.20 158.52 952.10 154.74"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M990.32 89.32C991.09 83.39 991.12 77.70 990.44 72.42"/>
+    <path stroke="#685652" d="M990.32 89.32C991.09 83.39 991.12 77.70 990.44 72.42"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M818.85 149.93C818.85 146.96 819.52 143.40 820.85 139.36"/>
+    <path stroke="#6B212C" d="M818.85 149.93C818.85 146.96 819.52 143.40 820.85 139.36"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M941.51 56.45C942.12 53.46 942.21 51.19 941.78 49.70"/>
+    <path stroke="#27363F" d="M941.51 56.45C942.12 53.46 942.21 51.19 941.78 49.70"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M868.28 167.48C869.72 167.35 871.63 166.41 873.96 164.69"/>
+    <path stroke="#27363F" d="M868.28 167.48C869.72 167.35 871.63 166.41 873.96 164.69"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M921.95 168.20C926.84 167.61 931.91 166.15 937.01 163.87"/>
+    <path stroke="#685652" d="M921.95 168.20C926.84 167.61 931.91 166.15 937.01 163.87"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M822.19 60.77C828.16 57.79 834.41 55.34 840.76 53.51"/>
+    <path stroke="#6B212C" d="M822.19 60.77C828.16 57.79 834.41 55.34 840.76 53.51"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M805.49 71.14C810.60 67.25 816.22 63.76 822.19 60.77"/>
+    <path stroke="#6B212C" d="M805.49 71.14C810.60 67.25 816.22 63.76 822.19 60.77"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M900.92 52.86C904.49 51.60 907.60 51.06 910.16 51.27"/>
+    <path stroke="#6B212C" d="M900.92 52.86C904.49 51.60 907.60 51.06 910.16 51.27"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M840.76 53.51C847.11 51.68 853.49 50.48 859.71 49.94"/>
+    <path stroke="#6B212C" d="M840.76 53.51C847.11 51.68 853.49 50.48 859.71 49.94"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M990.44 72.42C989.75 67.14 988.34 62.33 986.25 58.12"/>
+    <path stroke="#685652" d="M990.44 72.42C989.75 67.14 988.34 62.33 986.25 58.12"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M792.02 83.77C795.85 79.29 800.38 75.03 805.49 71.14"/>
+    <path stroke="#6B212C" d="M792.02 83.77C795.85 79.29 800.38 75.03 805.49 71.14"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M859.71 49.94C865.92 49.41 871.91 49.55 877.48 50.35"/>
+    <path stroke="#6B212C" d="M859.71 49.94C865.92 49.41 871.91 49.55 877.48 50.35"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M908.15 167.37C912.42 168.51 917.07 168.79 921.95 168.20"/>
+    <path stroke="#685652" d="M908.15 167.37C912.42 168.51 917.07 168.79 921.95 168.20"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M820.85 156.90C819.52 155.24 818.85 152.90 818.85 149.93"/>
+    <path stroke="#6B212C" d="M820.85 156.90C819.52 155.24 818.85 152.90 818.85 149.93"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M782.86 97.65C785.10 92.93 788.19 88.26 792.02 83.77"/>
+    <path stroke="#6B212C" d="M782.86 97.65C785.10 92.93 788.19 88.26 792.02 83.77"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M941.78 49.70C941.35 48.20 940.40 47.51 938.96 47.63"/>
+    <path stroke="#27363F" d="M941.78 49.70C941.35 48.20 940.40 47.51 938.96 47.63"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M986.25 58.12C984.17 53.92 981.43 50.37 978.12 47.59"/>
+    <path stroke="#685652" d="M986.25 58.12C984.17 53.92 981.43 50.37 978.12 47.59"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M865.46 165.41C865.89 166.90 866.84 167.60 868.28 167.48"/>
+    <path stroke="#27363F" d="M865.46 165.41C865.89 166.90 866.84 167.60 868.28 167.48"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M910.16 51.27C912.72 51.47 914.69 52.42 916.03 54.07"/>
+    <path stroke="#6B212C" d="M910.16 51.27C912.72 51.47 914.69 52.42 916.03 54.07"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M877.48 50.35C883.06 51.16 888.17 52.63 892.65 54.71"/>
+    <path stroke="#6B212C" d="M877.48 50.35C883.06 51.16 888.17 52.63 892.65 54.71"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M896.71 161.44C900.02 164.23 903.88 166.22 908.15 167.37"/>
+    <path stroke="#685652" d="M896.71 161.44C900.02 164.23 903.88 166.22 908.15 167.37"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M778.77 111.64C779.24 107.07 780.62 102.36 782.86 97.65"/>
+    <path stroke="#6B212C" d="M778.77 111.64C779.24 107.07 780.62 102.36 782.86 97.65"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M985.93 154.77C991.85 151.67 997.35 147.81 1002.26 143.30"/>
+    <path stroke="#865156" d="M985.93 154.77C991.85 151.67 997.35 147.81 1002.26 143.30"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M826.72 159.70C824.16 159.49 822.19 158.55 820.85 156.90"/>
+    <path stroke="#6B212C" d="M826.72 159.70C824.16 159.49 822.19 158.55 820.85 156.90"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M967.24 161.59C973.71 160.16 980.00 157.86 985.93 154.77"/>
+    <path stroke="#865156" d="M967.24 161.59C973.71 160.16 980.00 157.86 985.93 154.77"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M978.12 47.59C974.80 44.80 970.95 42.81 966.68 41.66"/>
+    <path stroke="#685652" d="M978.12 47.59C974.80 44.80 970.95 42.81 966.68 41.66"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M1002.26 143.30C1007.17 138.80 1011.43 133.69 1014.92 128.13"/>
+    <path stroke="#865156" d="M1002.26 143.30C1007.17 138.80 1011.43 133.69 1014.92 128.13"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M892.65 54.71C897.14 56.80 900.96 59.48 903.99 62.67"/>
+    <path stroke="#6B212C" d="M892.65 54.71C897.14 56.80 900.96 59.48 903.99 62.67"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M947.72 163.23C954.21 163.58 960.78 163.02 967.24 161.59"/>
+    <path stroke="#865156" d="M947.72 163.23C954.21 163.58 960.78 163.02 967.24 161.59"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M938.96 47.63C937.52 47.75 935.61 48.69 933.28 50.42"/>
+    <path stroke="#27363F" d="M938.96 47.63C937.52 47.75 935.61 48.69 933.28 50.42"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M853.41 45.23C859.87 46.93 866.16 49.25 872.09 52.10"/>
+    <path stroke="#43535D" d="M853.41 45.23C859.87 46.93 866.16 49.25 872.09 52.10"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M833.89 42.06C840.37 42.46 846.94 43.53 853.41 45.23"/>
+    <path stroke="#43535D" d="M833.89 42.06C840.37 42.46 846.94 43.53 853.41 45.23"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M1014.92 128.13C1018.41 122.58 1021.09 116.63 1022.88 110.48"/>
+    <path stroke="#865156" d="M1014.92 128.13C1018.41 122.58 1021.09 116.63 1022.88 110.48"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M865.73 158.66C865.12 161.65 865.03 163.92 865.46 165.41"/>
+    <path stroke="#27363F" d="M865.73 158.66C865.12 161.65 865.03 163.92 865.46 165.41"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M916.03 54.07C917.36 55.73 918.03 58.07 918.03 61.04"/>
+    <path stroke="#6B212C" d="M916.03 54.07C917.36 55.73 918.03 58.07 918.03 61.04"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M928.95 159.54C934.92 161.64 941.24 162.88 947.72 163.23"/>
+    <path stroke="#865156" d="M928.95 159.54C934.92 161.64 941.24 162.88 947.72 163.23"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M872.09 52.10C878.01 54.96 883.51 58.33 888.42 62.11"/>
+    <path stroke="#43535D" d="M872.09 52.10C878.01 54.96 883.51 58.33 888.42 62.11"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M815.11 42.83C821.08 41.91 827.40 41.65 833.89 42.06"/>
+    <path stroke="#43535D" d="M815.11 42.83C821.08 41.91 827.40 41.65 833.89 42.06"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M888.57 150.90C890.66 155.11 893.40 158.65 896.71 161.44"/>
+    <path stroke="#685652" d="M888.57 150.90C890.66 155.11 893.40 158.65 896.71 161.44"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M780.06 124.61C778.73 120.57 778.29 116.20 778.77 111.64"/>
+    <path stroke="#6B212C" d="M780.06 124.61C778.73 120.57 778.29 116.20 778.77 111.64"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M1022.88 110.48C1024.67 104.33 1025.55 98.03 1025.50 91.78"/>
+    <path stroke="#865156" d="M1022.88 110.48C1024.67 104.33 1025.55 98.03 1025.50 91.78"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M912.44 150.83C917.42 154.51 922.98 157.44 928.95 159.54"/>
+    <path stroke="#865156" d="M912.44 150.83C917.42 154.51 922.98 157.44 928.95 159.54"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M888.42 62.11C893.33 65.89 897.59 70.04 901.08 74.44"/>
+    <path stroke="#43535D" d="M888.42 62.11C893.33 65.89 897.59 70.04 901.08 74.44"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M966.68 41.66C962.41 40.52 957.76 40.24 952.87 40.83"/>
+    <path stroke="#685652" d="M966.68 41.66C962.41 40.52 957.76 40.24 952.87 40.83"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M903.99 62.67C907.02 65.86 909.24 69.54 910.57 73.58"/>
+    <path stroke="#6B212C" d="M903.99 62.67C907.02 65.86 909.24 69.54 910.57 73.58"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M1025.50 91.78C1025.44 85.53 1024.45 79.39 1022.56 73.55"/>
+    <path stroke="#865156" d="M1025.50 91.78C1025.44 85.53 1024.45 79.39 1022.56 73.55"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M798.60 47.50C803.58 45.33 809.14 43.76 815.11 42.83"/>
+    <path stroke="#43535D" d="M798.60 47.50C803.58 45.33 809.14 43.76 815.11 42.83"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M835.96 158.11C832.39 159.37 829.28 159.90 826.72 159.70"/>
+    <path stroke="#6B212C" d="M835.96 158.11C832.39 159.37 829.28 159.90 826.72 159.70"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M933.28 50.42C930.95 52.15 928.22 54.65 925.19 57.84"/>
+    <path stroke="#27363F" d="M933.28 50.42C930.95 52.15 928.22 54.65 925.19 57.84"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M899.54 137.80C903.12 142.76 907.46 147.15 912.44 150.83"/>
+    <path stroke="#865156" d="M899.54 137.80C903.12 142.76 907.46 147.15 912.44 150.83"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M877.28 59.57C882.18 64.08 886.86 68.89 891.18 73.87"/>
+    <path stroke="#6A373C" d="M877.28 59.57C882.18 64.08 886.86 68.89 891.18 73.87"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M869.07 147.77C867.47 152.00 866.34 155.67 865.73 158.66"/>
+    <path stroke="#27363F" d="M869.07 147.77C867.47 152.00 866.34 155.67 865.73 158.66"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M862.18 47.23C867.29 50.91 872.37 55.06 877.28 59.57"/>
+    <path stroke="#6A373C" d="M862.18 47.23C867.29 50.91 872.37 55.06 877.28 59.57"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M884.39 136.61C885.08 141.89 886.49 146.70 888.57 150.90"/>
+    <path stroke="#685652" d="M884.39 136.61C885.08 141.89 886.49 146.70 888.57 150.90"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M918.03 61.04C918.03 64.01 917.36 67.57 916.03 71.61"/>
+    <path stroke="#6B212C" d="M918.03 61.04C918.03 64.01 917.36 67.57 916.03 71.61"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M891.18 73.87C895.49 78.85 899.39 83.93 902.76 88.98"/>
+    <path stroke="#6A373C" d="M891.18 73.87C895.49 78.85 899.39 83.93 902.76 88.98"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M786.64 135.52C783.61 132.33 781.39 128.65 780.06 124.61"/>
+    <path stroke="#6B212C" d="M786.64 135.52C783.61 132.33 781.39 128.65 780.06 124.61"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M1022.56 73.55C1020.66 67.70 1017.88 62.22 1014.30 57.25"/>
+    <path stroke="#865156" d="M1022.56 73.55C1020.66 67.70 1017.88 62.22 1014.30 57.25"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M901.08 74.44C904.57 78.84 907.25 83.44 909.04 88.10"/>
+    <path stroke="#43535D" d="M901.08 74.44C904.57 78.84 907.25 83.44 909.04 88.10"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M884.64 72.08C888.13 77.63 891.76 83.28 895.43 88.84"/>
+    <path stroke="#847570" d="M884.64 72.08C888.13 77.63 891.76 83.28 895.43 88.84"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M952.87 40.83C947.99 41.42 942.92 42.88 937.82 45.15"/>
+    <path stroke="#685652" d="M952.87 40.83C947.99 41.42 942.92 42.88 937.82 45.15"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M891.28 121.51C893.17 127.35 895.95 132.84 899.54 137.80"/>
+    <path stroke="#865156" d="M891.28 121.51C893.17 127.35 895.95 132.84 899.54 137.80"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M785.70 55.67C789.28 52.42 793.62 49.67 798.60 47.50"/>
+    <path stroke="#43535D" d="M785.70 55.67C789.28 52.42 793.62 49.67 798.60 47.50"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M847.13 37.87C852.01 40.41 857.08 43.56 862.18 47.23"/>
+    <path stroke="#6A373C" d="M847.13 37.87C852.01 40.41 857.08 43.56 862.18 47.23"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M901.38 122.05C905.21 127.47 909.75 132.41 914.86 136.73"/>
+    <path stroke="#27363F" d="M901.38 122.05C905.21 127.47 909.75 132.41 914.86 136.73"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M914.86 136.73C919.96 141.05 925.59 144.70 931.56 147.57"/>
+    <path stroke="#27363F" d="M914.86 136.73C919.96 141.05 925.59 144.70 931.56 147.57"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M895.43 88.84C899.09 94.41 902.75 99.83 906.29 104.96"/>
+    <path stroke="#847570" d="M895.43 88.84C899.09 94.41 902.75 99.83 906.29 104.96"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M910.57 73.58C911.91 77.62 912.34 81.99 911.87 86.55"/>
+    <path stroke="#6B212C" d="M910.57 73.58C911.91 77.62 912.34 81.99 911.87 86.55"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M889.84 87.75C892.40 93.78 895.51 99.70 899.08 105.35"/>
+    <path stroke="#4E2A34" d="M889.84 87.75C892.40 93.78 895.51 99.70 899.08 105.35"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M892.23 104.71C894.47 110.79 897.55 116.63 901.38 122.05"/>
+    <path stroke="#27363F" d="M892.23 104.71C894.47 110.79 897.55 116.63 901.38 122.05"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M874.81 56.02C877.84 61.11 881.15 66.52 884.64 72.08"/>
+    <path stroke="#847570" d="M874.81 56.02C877.84 61.11 881.15 66.52 884.64 72.08"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M899.08 105.35C902.66 111.00 906.66 116.32 910.96 121.14"/>
+    <path stroke="#4E2A34" d="M899.08 105.35C902.66 111.00 906.66 116.32 910.96 121.14"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M931.56 147.57C937.53 150.44 943.78 152.50 950.13 153.68"/>
+    <path stroke="#27363F" d="M931.56 147.57C937.53 150.44 943.78 152.50 950.13 153.68"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M902.76 88.98C906.13 94.02 908.94 98.97 911.09 103.67"/>
+    <path stroke="#6A373C" d="M902.76 88.98C906.13 94.02 908.94 98.97 911.09 103.67"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M1014.30 57.25C1010.72 52.29 1006.38 47.90 1001.40 44.22"/>
+    <path stroke="#865156" d="M1014.30 57.25C1010.72 52.29 1006.38 47.90 1001.40 44.22"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M847.84 152.26C843.54 154.88 839.54 156.85 835.96 158.11"/>
+    <path stroke="#6B212C" d="M847.84 152.26C843.54 154.88 839.54 156.85 835.96 158.11"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M884.51 119.71C883.74 125.64 883.70 131.33 884.39 136.61"/>
+    <path stroke="#685652" d="M884.51 119.71C883.74 125.64 883.70 131.33 884.39 136.61"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M925.19 57.84C922.16 61.03 918.85 64.88 915.36 69.28"/>
+    <path stroke="#27363F" d="M925.19 57.84C922.16 61.03 918.85 64.88 915.36 69.28"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M883.97 69.75C885.31 75.66 887.28 81.73 889.84 87.75"/>
+    <path stroke="#4E2A34" d="M883.97 69.75C885.31 75.66 887.28 81.73 889.84 87.75"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M888.34 103.27C888.40 109.52 889.38 115.66 891.28 121.51"/>
+    <path stroke="#865156" d="M888.34 103.27C888.40 109.52 889.38 115.66 891.28 121.51"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M875.21 133.62C872.74 138.76 870.68 143.53 869.07 147.77"/>
+    <path stroke="#27363F" d="M875.21 133.62C872.74 138.76 870.68 143.53 869.07 147.77"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M888.13 86.12C888.61 92.37 889.98 98.63 892.23 104.71"/>
+    <path stroke="#27363F" d="M888.13 86.12C888.61 92.37 889.98 98.63 892.23 104.71"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M906.29 104.96C909.83 110.08 913.22 114.85 916.35 119.11"/>
+    <path stroke="#847570" d="M906.29 104.96C909.83 110.08 913.22 114.85 916.35 119.11"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M910.96 121.14C915.26 125.95 919.82 130.22 924.50 133.82"/>
+    <path stroke="#4E2A34" d="M910.96 121.14C915.26 125.95 919.82 130.22 924.50 133.82"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M950.13 153.68C956.48 154.87 962.86 155.17 969.07 154.58"/>
+    <path stroke="#27363F" d="M950.13 153.68C956.48 154.87 962.86 155.17 969.07 154.58"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M909.04 88.10C910.83 92.76 911.71 97.44 911.66 101.98"/>
+    <path stroke="#43535D" d="M909.04 88.10C910.83 92.76 911.71 97.44 911.66 101.98"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M916.03 71.61C914.69 75.65 912.72 80.13 910.16 84.92"/>
+    <path stroke="#6B212C" d="M916.03 71.61C914.69 75.65 912.72 80.13 910.16 84.92"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M937.82 45.15C932.71 47.43 927.63 50.51 922.72 54.29"/>
+    <path stroke="#685652" d="M937.82 45.15C932.71 47.43 927.63 50.51 922.72 54.29"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M797.98 143.48C793.49 141.39 789.68 138.71 786.64 135.52"/>
+    <path stroke="#6B212C" d="M797.98 143.48C793.49 141.39 789.68 138.71 786.64 135.52"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M1001.40 44.22C996.42 40.54 990.86 37.61 984.89 35.51"/>
+    <path stroke="#865156" d="M1001.40 44.22C996.42 40.54 990.86 37.61 984.89 35.51"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M833.32 32.22C837.59 33.42 842.24 35.33 847.13 37.87"/>
+    <path stroke="#6A373C" d="M833.32 32.22C837.59 33.42 842.24 35.33 847.13 37.87"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M866.72 41.97C869.05 46.19 871.78 50.92 874.81 56.02"/>
+    <path stroke="#847570" d="M866.72 41.97C869.05 46.19 871.78 50.92 874.81 56.02"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M777.44 66.70C779.34 62.63 782.12 58.92 785.70 55.67"/>
+    <path stroke="#43535D" d="M777.44 66.70C779.34 62.63 782.12 58.92 785.70 55.67"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M890.96 84.57C889.17 90.72 888.29 97.02 888.34 103.27"/>
+    <path stroke="#865156" d="M890.96 84.57C889.17 90.72 888.29 97.02 888.34 103.27"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M889.43 67.78C888.09 73.69 887.66 79.87 888.13 86.12"/>
+    <path stroke="#27363F" d="M889.43 67.78C888.09 73.69 887.66 79.87 888.13 86.12"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M881.97 52.82C881.97 58.14 882.64 63.84 883.97 69.75"/>
+    <path stroke="#4E2A34" d="M881.97 52.82C881.97 58.14 882.64 63.84 883.97 69.75"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M888.91 101.59C886.75 107.68 885.27 113.79 884.51 119.71"/>
+    <path stroke="#685652" d="M888.91 101.59C886.75 107.68 885.27 113.79 884.51 119.71"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M969.07 154.58C975.29 153.98 981.27 152.50 986.85 150.18"/>
+    <path stroke="#27363F" d="M969.07 154.58C975.29 153.98 981.27 152.50 986.85 150.18"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M911.87 86.55C911.39 91.12 910.02 95.83 907.77 100.54"/>
+    <path stroke="#6B212C" d="M911.87 86.55C911.39 91.12 910.02 95.83 907.77 100.54"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M911.09 103.67C913.25 108.37 914.73 112.78 915.49 116.75"/>
+    <path stroke="#6A373C" d="M911.09 103.67C913.25 108.37 914.73 112.78 915.49 116.75"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M915.36 69.28C911.87 73.68 908.24 78.58 904.57 83.83"/>
+    <path stroke="#27363F" d="M915.36 69.28C911.87 73.68 908.24 78.58 904.57 83.83"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M924.50 133.82C929.18 137.41 933.94 140.29 938.62 142.37"/>
+    <path stroke="#4E2A34" d="M924.50 133.82C929.18 137.41 933.94 140.29 938.62 142.37"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M984.89 35.51C978.92 33.41 972.60 32.17 966.11 31.82"/>
+    <path stroke="#865156" d="M984.89 35.51C978.92 33.41 972.60 32.17 966.11 31.82"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M861.38 142.61C856.70 146.39 852.14 149.63 847.84 152.26"/>
+    <path stroke="#6B212C" d="M861.38 142.61C856.70 146.39 852.14 149.63 847.84 152.26"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M922.72 54.29C917.82 58.07 913.14 62.52 908.82 67.49"/>
+    <path stroke="#685652" d="M922.72 54.29C917.82 58.07 913.14 62.52 908.82 67.49"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M883.65 117.35C880.52 122.99 877.68 128.47 875.21 133.62"/>
+    <path stroke="#27363F" d="M883.65 117.35C880.52 122.99 877.68 128.47 875.21 133.62"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M898.92 66.92C895.43 72.47 892.75 78.42 890.96 84.57"/>
+    <path stroke="#865156" d="M898.92 66.92C895.43 72.47 892.75 78.42 890.96 84.57"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M897.24 83.70C893.87 89.47 891.06 95.49 888.91 101.59"/>
+    <path stroke="#685652" d="M897.24 83.70C893.87 89.47 891.06 95.49 888.91 101.59"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M916.35 119.11C919.48 123.38 922.32 127.10 924.79 130.17"/>
+    <path stroke="#847570" d="M916.35 119.11C919.48 123.38 922.32 127.10 924.79 130.17"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M908.82 67.49C904.51 72.47 900.61 77.93 897.24 83.70"/>
+    <path stroke="#685652" d="M908.82 67.49C904.51 72.47 900.61 77.93 897.24 83.70"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M910.16 84.92C907.60 89.71 904.49 94.75 900.92 99.90"/>
+    <path stroke="#6B212C" d="M910.16 84.92C907.60 89.71 904.49 94.75 900.92 99.90"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M966.11 31.82C959.63 31.48 953.06 32.03 946.59 33.46"/>
+    <path stroke="#865156" d="M966.11 31.82C959.63 31.48 953.06 32.03 946.59 33.46"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M904.57 83.83C900.91 89.08 897.25 94.62 893.71 100.30"/>
+    <path stroke="#27363F" d="M904.57 83.83C900.91 89.08 897.25 94.62 893.71 100.30"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M896.01 51.19C892.98 56.28 890.76 61.87 889.43 67.78"/>
+    <path stroke="#27363F" d="M896.01 51.19C892.98 56.28 890.76 61.87 889.43 67.78"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M893.71 100.30C890.17 105.97 886.78 111.72 883.65 117.35"/>
+    <path stroke="#27363F" d="M893.71 100.30C890.17 105.97 886.78 111.72 883.65 117.35"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M813.15 147.84C807.57 147.03 802.47 145.56 797.98 143.48"/>
+    <path stroke="#6B212C" d="M813.15 147.84C807.57 147.03 802.47 145.56 797.98 143.48"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M911.66 101.98C911.60 106.53 910.62 110.90 908.72 114.96"/>
+    <path stroke="#43535D" d="M911.66 101.98C911.60 106.53 910.62 110.90 908.72 114.96"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M911.58 51.75C906.67 56.26 902.41 61.36 898.92 66.92"/>
+    <path stroke="#865156" d="M911.58 51.75C906.67 56.26 902.41 61.36 898.92 66.92"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M986.85 150.18C992.43 147.85 997.53 144.71 1002.02 140.85"/>
+    <path stroke="#27363F" d="M986.85 150.18C992.43 147.85 997.53 144.71 1002.02 140.85"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M946.59 33.46C940.13 34.89 933.84 37.19 927.91 40.28"/>
+    <path stroke="#865156" d="M946.59 33.46C940.13 34.89 933.84 37.19 927.91 40.28"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M927.91 40.28C921.99 43.38 916.49 47.24 911.58 51.75"/>
+    <path stroke="#865156" d="M927.91 40.28C921.99 43.38 916.49 47.24 911.58 51.75"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M861.04 31.06C862.48 34.07 864.39 37.74 866.72 41.97"/>
+    <path stroke="#847570" d="M861.04 31.06C862.48 34.07 864.39 37.74 866.72 41.97"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M875.50 129.96C870.82 134.58 866.06 138.84 861.38 142.61"/>
+    <path stroke="#6B212C" d="M875.50 129.96C870.82 134.58 866.06 138.84 861.38 142.61"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M821.88 30.76C825.20 30.53 829.05 31.02 833.32 32.22"/>
+    <path stroke="#6A373C" d="M821.88 30.76C825.20 30.53 829.05 31.02 833.32 32.22"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M883.97 38.32C882.64 42.61 881.97 47.50 881.97 52.82"/>
+    <path stroke="#4E2A34" d="M883.97 38.32C882.64 42.61 881.97 47.50 881.97 52.82"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M774.50 79.67C774.56 75.13 775.55 70.76 777.44 66.70"/>
+    <path stroke="#43535D" d="M774.50 79.67C774.56 75.13 775.55 70.76 777.44 66.70"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M900.92 99.90C897.34 105.05 893.34 110.24 889.04 115.33"/>
+    <path stroke="#6B212C" d="M900.92 99.90C897.34 105.05 893.34 110.24 889.04 115.33"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M907.77 100.54C905.53 105.26 902.45 109.93 898.62 114.42"/>
+    <path stroke="#6B212C" d="M907.77 100.54C905.53 105.26 902.45 109.93 898.62 114.42"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M889.04 115.33C884.74 120.42 880.18 125.35 875.50 129.96"/>
+    <path stroke="#6B212C" d="M889.04 115.33C884.74 120.42 880.18 125.35 875.50 129.96"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M938.62 142.37C943.30 144.45 947.86 145.71 952.16 146.11"/>
+    <path stroke="#4E2A34" d="M938.62 142.37C943.30 144.45 947.86 145.71 952.16 146.11"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M915.49 116.75C916.26 120.73 916.30 124.24 915.61 127.17"/>
+    <path stroke="#6A373C" d="M915.49 116.75C916.26 120.73 916.30 124.24 915.61 127.17"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M907.35 37.67C902.86 41.54 899.04 46.09 896.01 51.19"/>
+    <path stroke="#27363F" d="M907.35 37.67C902.86 41.54 899.04 46.09 896.01 51.19"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M1002.02 140.85C1006.51 136.98 1010.32 132.43 1013.36 127.33"/>
+    <path stroke="#27363F" d="M1002.02 140.85C1006.51 136.98 1010.32 132.43 1013.36 127.33"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M830.93 148.25C824.71 148.78 818.73 148.64 813.15 147.84"/>
+    <path stroke="#6B212C" d="M830.93 148.25C824.71 148.78 818.73 148.64 813.15 147.84"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M924.79 130.17C927.26 133.23 929.32 135.61 930.93 137.22"/>
+    <path stroke="#847570" d="M924.79 130.17C927.26 133.23 929.32 135.61 930.93 137.22"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M898.62 114.42C894.79 118.90 890.25 123.16 885.14 127.05"/>
+    <path stroke="#6B212C" d="M898.62 114.42C894.79 118.90 890.25 123.16 885.14 127.05"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M908.72 114.96C906.83 119.02 904.05 122.73 900.46 125.98"/>
+    <path stroke="#43535D" d="M908.72 114.96C906.83 119.02 904.05 122.73 900.46 125.98"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M922.52 28.34C916.94 30.66 911.83 33.81 907.35 37.67"/>
+    <path stroke="#27363F" d="M922.52 28.34C916.94 30.66 911.83 33.81 907.35 37.67"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M849.87 144.68C843.52 146.51 837.14 147.71 830.93 148.25"/>
+    <path stroke="#6B212C" d="M849.87 144.68C843.52 146.51 837.14 147.71 830.93 148.25"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M889.84 27.42C887.28 30.35 885.31 34.02 883.97 38.32"/>
+    <path stroke="#4E2A34" d="M889.84 27.42C887.28 30.35 885.31 34.02 883.97 38.32"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M1013.36 127.33C1016.39 122.24 1018.61 116.65 1019.94 110.74"/>
+    <path stroke="#27363F" d="M1013.36 127.33C1016.39 122.24 1018.61 116.65 1019.94 110.74"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M777.12 93.55C775.33 88.89 774.45 84.22 774.50 79.67"/>
+    <path stroke="#43535D" d="M777.12 93.55C775.33 88.89 774.45 84.22 774.50 79.67"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M858.22 24.19C858.65 25.74 859.60 28.05 861.04 31.06"/>
+    <path stroke="#847570" d="M858.22 24.19C858.65 25.74 859.60 28.05 861.04 31.06"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M885.14 127.05C880.04 130.94 874.41 134.43 868.44 137.42"/>
+    <path stroke="#6B212C" d="M885.14 127.05C880.04 130.94 874.41 134.43 868.44 137.42"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M813.75 33.60C815.83 31.95 818.57 30.99 821.88 30.76"/>
+    <path stroke="#6A373C" d="M813.75 33.60C815.83 31.95 818.57 30.99 821.88 30.76"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M868.44 137.42C862.47 140.40 856.22 142.85 849.87 144.68"/>
+    <path stroke="#6B212C" d="M868.44 137.42C862.47 140.40 856.22 142.85 849.87 144.68"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M952.16 146.11C956.46 146.50 960.46 146.03 964.04 144.72"/>
+    <path stroke="#4E2A34" d="M952.16 146.11C956.46 146.50 960.46 146.03 964.04 144.72"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M915.61 127.17C914.92 130.11 913.51 132.43 911.43 134.08"/>
+    <path stroke="#6A373C" d="M915.61 127.17C914.92 130.11 913.51 132.43 911.43 134.08"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M940.29 23.94C934.08 24.54 928.09 26.02 922.52 28.34"/>
+    <path stroke="#27363F" d="M940.29 23.94C934.08 24.54 928.09 26.02 922.52 28.34"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M1019.94 110.74C1021.27 104.82 1021.71 98.65 1021.23 92.40"/>
+    <path stroke="#27363F" d="M1019.94 110.74C1021.27 104.82 1021.71 98.65 1021.23 92.40"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M900.46 125.98C896.88 129.23 892.54 131.98 887.56 134.16"/>
+    <path stroke="#43535D" d="M900.46 125.98C896.88 129.23 892.54 131.98 887.56 134.16"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M930.93 137.22C932.53 138.83 933.66 139.67 934.27 139.70"/>
+    <path stroke="#847570" d="M930.93 137.22C932.53 138.83 933.66 139.67 934.27 139.70"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M785.08 107.21C781.59 102.82 778.91 98.22 777.12 93.55"/>
+    <path stroke="#43535D" d="M785.08 107.21C781.59 102.82 778.91 98.22 777.12 93.55"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M959.24 24.84C952.89 23.65 946.51 23.35 940.29 23.94"/>
+    <path stroke="#27363F" d="M959.24 24.84C952.89 23.65 946.51 23.35 940.29 23.94"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M1021.23 92.40C1020.76 86.15 1019.38 79.89 1017.14 73.81"/>
+    <path stroke="#27363F" d="M1021.23 92.40C1020.76 86.15 1019.38 79.89 1017.14 73.81"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M899.08 21.03C895.51 22.34 892.40 24.50 889.84 27.42"/>
+    <path stroke="#4E2A34" d="M899.08 21.03C895.51 22.34 892.40 24.50 889.84 27.42"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M809.56 40.51C810.25 37.57 811.66 35.25 813.75 33.60"/>
+    <path stroke="#6A373C" d="M809.56 40.51C810.25 37.57 811.66 35.25 813.75 33.60"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M964.04 144.72C967.61 143.40 970.72 141.24 973.28 138.32"/>
+    <path stroke="#4E2A34" d="M964.04 144.72C967.61 143.40 970.72 141.24 973.28 138.32"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M977.81 30.95C971.84 28.08 965.59 26.02 959.24 24.84"/>
+    <path stroke="#27363F" d="M977.81 30.95C971.84 28.08 965.59 26.02 959.24 24.84"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M858.49 21.90C857.88 21.87 857.79 22.64 858.22 24.19"/>
+    <path stroke="#847570" d="M858.49 21.90C857.88 21.87 857.79 22.64 858.22 24.19"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M1017.14 73.81C1014.90 67.73 1011.81 61.89 1007.98 56.47"/>
+    <path stroke="#27363F" d="M1017.14 73.81C1014.90 67.73 1011.81 61.89 1007.98 56.47"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M887.56 134.16C882.58 136.33 877.02 137.90 871.05 138.82"/>
+    <path stroke="#43535D" d="M887.56 134.16C882.58 136.33 877.02 137.90 871.05 138.82"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M994.51 41.79C989.40 37.47 983.78 33.82 977.81 30.95"/>
+    <path stroke="#27363F" d="M994.51 41.79C989.40 37.47 983.78 33.82 977.81 30.95"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M1007.98 56.47C1004.15 51.05 999.62 46.11 994.51 41.79"/>
+    <path stroke="#27363F" d="M1007.98 56.47C1004.15 51.05 999.62 46.11 994.51 41.79"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M797.74 119.55C792.83 115.77 788.57 111.61 785.08 107.21"/>
+    <path stroke="#43535D" d="M797.74 119.55C792.83 115.77 788.57 111.61 785.08 107.21"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M911.43 134.08C909.34 135.73 906.60 136.69 903.29 136.92"/>
+    <path stroke="#6A373C" d="M911.43 134.08C909.34 135.73 906.60 136.69 903.29 136.92"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M871.05 138.82C865.08 139.74 858.76 140.00 852.28 139.60"/>
+    <path stroke="#43535D" d="M871.05 138.82C865.08 139.74 858.76 140.00 852.28 139.60"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M910.96 19.64C906.66 19.24 902.66 19.71 899.08 21.03"/>
+    <path stroke="#4E2A34" d="M910.96 19.64C906.66 19.24 902.66 19.71 899.08 21.03"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M814.07 129.55C808.15 126.70 802.65 123.33 797.74 119.55"/>
+    <path stroke="#43535D" d="M814.07 129.55C808.15 126.70 802.65 123.33 797.74 119.55"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M934.27 139.70C934.88 139.74 934.97 138.97 934.54 137.41"/>
+    <path stroke="#847570" d="M934.27 139.70C934.88 139.74 934.97 138.97 934.54 137.41"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M852.28 139.60C845.79 139.19 839.22 138.12 832.76 136.42"/>
+    <path stroke="#43535D" d="M852.28 139.60C845.79 139.19 839.22 138.12 832.76 136.42"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M832.76 136.42C826.29 134.72 820.00 132.41 814.07 129.55"/>
+    <path stroke="#43535D" d="M832.76 136.42C826.29 134.72 820.00 132.41 814.07 129.55"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M973.28 138.32C975.84 135.39 977.81 131.72 979.15 127.43"/>
+    <path stroke="#4E2A34" d="M973.28 138.32C975.84 135.39 977.81 131.72 979.15 127.43"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M809.68 50.93C808.91 46.95 808.88 43.44 809.56 40.51"/>
+    <path stroke="#6A373C" d="M809.68 50.93C808.91 46.95 808.88 43.44 809.56 40.51"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M861.83 24.38C860.23 22.77 859.10 21.93 858.49 21.90"/>
+    <path stroke="#847570" d="M861.83 24.38C860.23 22.77 859.10 21.93 858.49 21.90"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M903.29 136.92C899.98 137.15 896.12 136.66 891.85 135.46"/>
+    <path stroke="#6A373C" d="M903.29 136.92C899.98 137.15 896.12 136.66 891.85 135.46"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M924.50 23.37C919.82 21.29 915.26 20.03 910.96 19.64"/>
+    <path stroke="#4E2A34" d="M924.50 23.37C919.82 21.29 915.26 20.03 910.96 19.64"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M979.15 127.43C980.48 123.13 981.15 118.25 981.15 112.92"/>
+    <path stroke="#4E2A34" d="M979.15 127.43C980.48 123.13 981.15 118.25 981.15 112.92"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M934.54 137.41C934.11 135.86 933.16 133.55 931.72 130.54"/>
+    <path stroke="#847570" d="M934.54 137.41C934.11 135.86 933.16 133.55 931.72 130.54"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M814.08 64.01C811.92 59.31 810.44 54.90 809.68 50.93"/>
+    <path stroke="#6A373C" d="M814.08 64.01C811.92 59.31 810.44 54.90 809.68 50.93"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M891.85 135.46C887.58 134.26 882.93 132.36 878.05 129.82"/>
+    <path stroke="#6A373C" d="M891.85 135.46C887.58 134.26 882.93 132.36 878.05 129.82"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M867.97 31.44C865.51 28.37 863.44 26.00 861.83 24.38"/>
+    <path stroke="#847570" d="M867.97 31.44C865.51 28.37 863.44 26.00 861.83 24.38"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M938.62 31.92C933.94 28.33 929.18 25.45 924.50 23.37"/>
+    <path stroke="#4E2A34" d="M938.62 31.92C933.94 28.33 929.18 25.45 924.50 23.37"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M981.15 112.92C981.15 107.60 980.48 101.90 979.15 95.99"/>
+    <path stroke="#4E2A34" d="M981.15 112.92C981.15 107.60 980.48 101.90 979.15 95.99"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M822.41 78.70C819.04 73.66 816.23 68.71 814.08 64.01"/>
+    <path stroke="#6A373C" d="M822.41 78.70C819.04 73.66 816.23 68.71 814.08 64.01"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M878.05 129.82C873.16 127.27 868.09 124.12 862.99 120.45"/>
+    <path stroke="#6A373C" d="M878.05 129.82C873.16 127.27 868.09 124.12 862.99 120.45"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M931.72 130.54C930.28 127.53 928.37 123.86 926.04 119.63"/>
+    <path stroke="#847570" d="M931.72 130.54C930.28 127.53 928.37 123.86 926.04 119.63"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M952.16 44.61C947.86 39.79 943.30 35.52 938.62 31.92"/>
+    <path stroke="#4E2A34" d="M952.16 44.61C947.86 39.79 943.30 35.52 938.62 31.92"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M979.15 95.99C977.81 90.08 975.84 84.02 973.28 77.99"/>
+    <path stroke="#4E2A34" d="M979.15 95.99C977.81 90.08 975.84 84.02 973.28 77.99"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M833.99 93.81C829.68 88.84 825.78 83.75 822.41 78.70"/>
+    <path stroke="#6A373C" d="M833.99 93.81C829.68 88.84 825.78 83.75 822.41 78.70"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M964.04 60.39C960.46 54.74 956.46 49.42 952.16 44.61"/>
+    <path stroke="#4E2A34" d="M964.04 60.39C960.46 54.74 956.46 49.42 952.16 44.61"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M876.42 42.49C873.29 38.22 870.44 34.50 867.97 31.44"/>
+    <path stroke="#847570" d="M876.42 42.49C873.29 38.22 870.44 34.50 867.97 31.44"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M973.28 77.99C970.72 71.97 967.61 66.04 964.04 60.39"/>
+    <path stroke="#4E2A34" d="M973.28 77.99C970.72 71.97 967.61 66.04 964.04 60.39"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M862.99 120.45C857.88 116.77 852.80 112.62 847.90 108.11"/>
+    <path stroke="#6A373C" d="M862.99 120.45C857.88 116.77 852.80 112.62 847.90 108.11"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M847.90 108.11C842.99 103.61 838.31 98.79 833.99 93.81"/>
+    <path stroke="#6A373C" d="M847.90 108.11C842.99 103.61 838.31 98.79 833.99 93.81"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M926.04 119.63C923.71 115.41 920.99 110.68 917.95 105.58"/>
+    <path stroke="#847570" d="M926.04 119.63C923.71 115.41 920.99 110.68 917.95 105.58"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M886.48 56.65C882.93 51.52 879.55 46.76 876.42 42.49"/>
+    <path stroke="#847570" d="M886.48 56.65C882.93 51.52 879.55 46.76 876.42 42.49"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M917.95 105.58C914.92 100.49 911.61 95.08 908.12 89.53"/>
+    <path stroke="#847570" d="M917.95 105.58C914.92 100.49 911.61 95.08 908.12 89.53"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M897.34 72.76C893.67 67.20 890.02 61.77 886.48 56.65"/>
+    <path stroke="#847570" d="M897.34 72.76C893.67 67.20 890.02 61.77 886.48 56.65"/>
+    <path stroke="#DCE0E8" stroke-width="6.2" stroke-linecap="butt" d="M908.12 89.53C904.63 83.97 901.00 78.32 897.34 72.76"/>
+    <path stroke="#847570" d="M908.12 89.53C904.63 83.97 901.00 78.32 897.34 72.76"/>
+  </g>
+  <text x="900" y="211" fill="#27363F" font-family="Georgia, DejaVu Serif, serif" font-size="23" font-weight="400" text-anchor="middle">Ten fibres</text>
+</svg></p>
+<p>In Appendix A.2 of <a href="https://arxiv.org/abs/2608.23266"><em>Elements of Topology, Differential Geometry and General Relativity for Physicists</em></a>, we trace a vector field numerically from 40 starting points. The integral curves are circles. Any two distinct fibres link once.</p>
+<p><a href="https://github.com/sarthak-hep/sarthak-hep/blob/main/docs/book.md#the-hopf-fibration">Explore the Hopf fibration</a> · <a href="https://github.com/sarthak-hep/sarthak-hep/blob/main/docs/book.md#chapter-guide">Find all 47 notebooks by chapter</a> · <a href="https://github.com/sarthak-hep/DiffGeo_Topology_in_Mathematica/archive/refs/heads/main.zip">Download the notebooks</a> · <a href="https://github.com/diffgeo-topology-mathematica/DiffGeo_Topology_in_Mathematica">Co-authors’ repository</a></p>
+<h3 id="finite-groups-in-mathematica"><a href="https://github.com/sarthak-hep/Group-Theory-by-Mathematica-#readme">Finite groups in Mathematica</a></h3>
+<p class="figure"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 232" width="1080" height="232" role="img" aria-labelledby="triangle-fig-title triangle-fig-desc">
+  <title id="triangle-fig-title">The six symmetries of the equilateral triangle</title>
+  <desc id="triangle-fig-desc">Vertices are numbered 1 at the top, 2 at lower left, 3 at lower right. Each permutation moves the three coloured labels. The three classes have sizes one, two and three.</desc>
+  <rect x="0" y="0" width="1080" height="232" rx="6" fill="#DCE0E8"/>
+  <g font-family="Arial, Helvetica, DejaVu Sans, sans-serif" fill="#27363F" text-anchor="middle">
+    <path d="M180 20v192" fill="none" stroke="#8EA1AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M540 20v192" fill="none" stroke="#8EA1AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="90" y="34" font-size="18" fill="#685652" font-weight="500" letter-spacing="1">IDENTITY</text>
+    <text x="360" y="34" font-size="18" fill="#685652" font-weight="500" letter-spacing="1">ROTATIONS</text>
+    <text x="810" y="34" font-size="18" fill="#685652" font-weight="500" letter-spacing="1">REFLECTIONS</text>
+    <path d="M90 72l-50 87h100z" fill="none" stroke="#27363F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="90" cy="72" r="17" fill="#27363F"/>
+    <text x="90" y="78" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">1</text>
+    <circle cx="40" cy="159" r="17" fill="#6B212C"/>
+    <text x="40" y="165" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">2</text>
+    <circle cx="140" cy="159" r="17" fill="#BEB3AC" stroke="#685652" stroke-width="1.5"/>
+    <text x="140" y="165" font-size="17" fill="#27363F" font-weight="700" letter-spacing="0">3</text>
+    <text x="90" y="211" font-size="21" fill="#27363F" font-weight="600" letter-spacing="1">e</text>
+    <path d="M270 72l-50 87h100z" fill="none" stroke="#27363F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="220" cy="159" r="17" fill="#27363F"/>
+    <text x="220" y="165" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">1</text>
+    <circle cx="320" cy="159" r="17" fill="#6B212C"/>
+    <text x="320" y="165" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">2</text>
+    <circle cx="270" cy="72" r="17" fill="#BEB3AC" stroke="#685652" stroke-width="1.5"/>
+    <text x="270" y="78" font-size="17" fill="#27363F" font-weight="700" letter-spacing="0">3</text>
+    <text x="270" y="211" font-size="21" fill="#27363F" font-weight="600" letter-spacing="1">(123)</text>
+    <path d="M450 72l-50 87h100z" fill="none" stroke="#27363F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="500" cy="159" r="17" fill="#27363F"/>
+    <text x="500" y="165" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">1</text>
+    <circle cx="450" cy="72" r="17" fill="#6B212C"/>
+    <text x="450" y="78" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">2</text>
+    <circle cx="400" cy="159" r="17" fill="#BEB3AC" stroke="#685652" stroke-width="1.5"/>
+    <text x="400" y="165" font-size="17" fill="#27363F" font-weight="700" letter-spacing="0">3</text>
+    <text x="450" y="211" font-size="21" fill="#27363F" font-weight="600" letter-spacing="1">(132)</text>
+    <path d="M630 72l-50 87h100z" fill="none" stroke="#27363F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M630 72 L630 179.01" fill="none" stroke="#685652" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+    <circle cx="630" cy="72" r="17" fill="#27363F"/>
+    <text x="630" y="78" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">1</text>
+    <circle cx="680" cy="159" r="17" fill="#6B212C"/>
+    <text x="680" y="165" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">2</text>
+    <circle cx="580" cy="159" r="17" fill="#BEB3AC" stroke="#685652" stroke-width="1.5"/>
+    <text x="580" y="165" font-size="17" fill="#27363F" font-weight="700" letter-spacing="0">3</text>
+    <text x="630" y="211" font-size="21" fill="#27363F" font-weight="600" letter-spacing="1">(23)</text>
+    <path d="M810 72l-50 87h100z" fill="none" stroke="#27363F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M760 159 L852.25 105.495" fill="none" stroke="#685652" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+    <circle cx="860" cy="159" r="17" fill="#27363F"/>
+    <text x="860" y="165" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">1</text>
+    <circle cx="760" cy="159" r="17" fill="#6B212C"/>
+    <text x="760" y="165" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">2</text>
+    <circle cx="810" cy="72" r="17" fill="#BEB3AC" stroke="#685652" stroke-width="1.5"/>
+    <text x="810" y="78" font-size="17" fill="#27363F" font-weight="700" letter-spacing="0">3</text>
+    <text x="810" y="211" font-size="21" fill="#27363F" font-weight="600" letter-spacing="1">(13)</text>
+    <path d="M990 72l-50 87h100z" fill="none" stroke="#27363F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1040 159 L947.75 105.495" fill="none" stroke="#685652" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+    <circle cx="940" cy="159" r="17" fill="#27363F"/>
+    <text x="940" y="165" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">1</text>
+    <circle cx="990" cy="72" r="17" fill="#6B212C"/>
+    <text x="990" y="78" font-size="17" fill="#FFFFFF" font-weight="700" letter-spacing="0">2</text>
+    <circle cx="1040" cy="159" r="17" fill="#BEB3AC" stroke="#685652" stroke-width="1.5"/>
+    <text x="1040" y="165" font-size="17" fill="#27363F" font-weight="700" letter-spacing="0">3</text>
+    <text x="990" y="211" font-size="21" fill="#27363F" font-weight="600" letter-spacing="1">(12)</text>
+  </g>
+</svg></p>
+<p>How can you tell which representations are hidden inside a set of matrices? Start with the <a href="https://github.com/sarthak-hep/Group-Theory-by-Mathematica-#from-three-traces-to-two-representations">three-trace example</a>, then explore nine collaborative notebooks on permutations, character tables and tensor products. The collection includes individual author credits and links to the <a href="https://github.com/iisc-ug-20/Group_Theory_for_Mathematica">companion materials for our paper</a>.</p>
+
+</div>
+</main>
+<footer><span>Sarthak Talukdar · <a href="https://github.com/sarthak-hep/PhD-Upgrade/blob/main/PORTFOLIO.md">Research on GitHub</a></span><a href="#top">Back to top</a></footer>
+</div>
+<script>
+(() => {
+  'use strict';
+  const $ = s => document.querySelector(s);
+  const all = s => [...document.querySelectorAll(s)];
+  const select = $('#chooser'), reset = $('#reset');
+  const works = all('article[data-by]'), persons = all('[data-person]');
+  const main = $('#publications'), research = $('#research'), list = $('#works');
+  let current = '', moved = false;
+
+  function paint(id) {
+    for (const edge of all('[data-pair]')) {
+      const matching = edge.dataset.pair.split(' ').includes(id);
+      edge.classList.toggle('active', !!id && matching);
+      edge.classList.toggle('muted', !!id && !matching);
+    }
+  }
+  function filter(id) {
+    const choice = [...select.options].find(o => o.value === id);
+    current = choice ? id : '';
+    select.value = current;
+    let count = 0;
+    for (const work of works) {
+      work.hidden = !!current && !work.dataset.by.split(' ').includes(current);
+      if (!work.hidden) count++;
+    }
+    for (const year of all('.year')) year.hidden = !year.querySelector('article:not([hidden])');
+    for (const node of persons) {
+      node.setAttribute('aria-pressed', String(current === node.dataset.person));
+    }
+    for (const link of all('.by')) {
+      if (link.dataset.author === current) link.setAttribute('aria-current','true');
+      else link.removeAttribute('aria-current');
+    }
+    let message = count + (count === 1 ? ' work' : ' works');
+    if (current) message += ' with ' + choice.textContent;
+    $('#status').textContent = message;
+    $('#tip').hidden = !!current;
+    $('#showResults').hidden = !current;
+    $('#showResults').textContent = 'View ' + message;
+    $('#heading').textContent = current ? 'Joint publications' : 'Publications and preprints';
+    reset.disabled = !(current || moved);
+    paint(current);
+  }
+
+  function setAuthor(id, reveal = false) {
+    if (id === 'talukdar' || id === current) id = '';
+    const hash = id ? '#author-' + id : '#publications';
+    try { history.replaceState(null, '', hash); }
+    catch { location.hash = hash; }
+    filter(id);
+    if (reveal) {
+      list.scrollIntoView({block:'start'});
+      $('#heading').focus({preventScroll:true});
+    }
+  }
+  function navigate() {
+    const hash = location.hash.slice(1);
+    const anchor = document.getElementById(hash);
+    const reading = hash === 'research' || !!(anchor && research.contains(anchor));
+    research.hidden = !reading;
+    main.hidden = reading;
+    const page = reading ? 'research' : hash === 'collaborations' ? 'collaborations' : 'publications';
+    const title = reading ? 'Research' : 'Publications and collaborations';
+    document.title = title + ' · Sarthak Talukdar';
+    for (const a of all('nav a')) {
+      if (a.hash === '#' + page) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    }
+    if (!reading) filter(hash.startsWith('author-') ? hash.slice(7) : '');
+    $('.skip').href = reading ? '#ai-for-science' : '#works';
+    $('.skip').textContent = reading ? 'Skip to research' : 'Skip to the publication list';
+    if (hash === 'research' || hash === 'publications') requestAnimationFrame(() => window.scrollTo(0,0));
+    else if (anchor && hash) anchor.scrollIntoView({block:'start'});
+  }
+  function reposition(node, x, y) {
+    node.setAttribute('transform','translate(' + x + ' ' + y + ')');
+    for (const line of node.ownerSVGElement.querySelectorAll('[data-pair]')) {
+      const index = line.dataset.pair.split(' ').indexOf(node.dataset.person);
+      if (index < 0) continue;
+      line.setAttribute('x'+(index+1), x);
+      line.setAttribute('y'+(index+1), y);
+    }
+  }
+
+  for (const node of persons) {
+    const key = node.dataset.person;
+    const svg = node.ownerSVGElement;
+    const xy = () => node.transform.baseVal.getItem(0).matrix;
+    node.dataset.home = xy().e + ' ' + xy().f;
+    let drag = null, suppress = false;
+    node.addEventListener('pointerenter', () => paint(key));
+    node.addEventListener('pointerleave', () => paint(current));
+    node.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        if (!e.repeat) setAuthor(key);
+      }
+    });
+    node.addEventListener('click', e => {
+      if (suppress && e.detail) { suppress = false; return; }
+      setAuthor(key);
+    });
+    node.addEventListener('pointerdown', e => {
+      if (!e.isPrimary || e.button !== 0) return;
+      suppress = false;
+      drag = {id:e.pointerId, x:e.clientX, y:e.clientY,
+              ox:xy().e, oy:xy().f, box:node.getBBox(), scale:svg.getScreenCTM().a};
+      node.setPointerCapture(e.pointerId);
+    });
+    node.addEventListener('pointermove', e => {
+      if (!drag || e.pointerId !== drag.id) return;
+      const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      if (!suppress && Math.hypot(dx,dy) < 5) return;
+      moved = suppress = true;
+      reset.disabled = false;
+      const area = svg.viewBox.baseVal, b = drag.box;
+      const x = Math.max(4-b.x, Math.min(area.width-b.x-b.width-4, drag.ox+dx/drag.scale));
+      const y = Math.max(4-b.y, Math.min(area.height-b.y-b.height-4, drag.oy+dy/drag.scale));
+      reposition(node,x,y);
+    });
+    node.addEventListener('lostpointercapture', () => { drag = null; });
+    node.addEventListener('pointercancel', () => { drag = null; });
+  }
+  $('#showResults').addEventListener('click', () => {
+    list.scrollIntoView({block:'start'});
+    $('#heading').focus({preventScroll:true});
+  });
+  select.addEventListener('change', () => setAuthor(select.value));
+  reset.addEventListener('click', () => {
+    for (const node of persons) reposition(node, ...node.dataset.home.split(' '));
+    moved = false;
+    setAuthor('');
+    select.focus({preventScroll:true});
+  });
+  for (const author of all('.by')) author.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    setAuthor(author.dataset.author, true);
+  });
+  $('footer a[href="#top"]').addEventListener('click', e => {
+    e.preventDefault();
+    window.scrollTo(0,0);
+    $('.identity').focus({preventScroll:true});
+  });
+  window.addEventListener('hashchange', navigate);
+  document.documentElement.classList.add('enhanced');
+  navigate();
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="graph narrow" width="360" height="340" viewBox="0 0 360 340" role="img" aria-label="Sarthak Talukdar and 7 co-authors">
+<title>Co-authorship across the works listed below</title>
+<desc>Lines connect authors of the same work. Larger filled circles indicate two joint works, smaller open circles one. ST is Sarthak Talukdar.</desc>
+<rect width="360" height="340" fill="#DCE0E8"/>
+<line data-pair="ananthanarayan bera" x1="155" y1="36" x2="232" y2="62" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="ananthanarayan chakrabarty" x1="155" y1="36" x2="243" y2="226" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera chakrabarty" x1="232" y1="62" x2="243" y2="226" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera das" x1="232" y1="62" x2="118" y2="136" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera lahiri" x1="232" y1="62" x2="132" y2="261" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera sheikh" x1="232" y1="62" x2="210" y2="301" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="bera talukdar" x1="232" y1="62" x2="184" y2="166" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="chakrabarty das" x1="243" y1="226" x2="118" y2="136" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="chakrabarty lahiri" x1="243" y1="226" x2="132" y2="261" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="chakrabarty sheikh" x1="243" y1="226" x2="210" y2="301" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="chakrabarty talukdar" x1="243" y1="226" x2="184" y2="166" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="krishnan talukdar" x1="265" y1="137" x2="184" y2="166" stroke="#685652" stroke-width="1.1" stroke-opacity="0.39"/>
+<line data-pair="ananthanarayan das" x1="155" y1="36" x2="118" y2="136" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="ananthanarayan lahiri" x1="155" y1="36" x2="132" y2="261" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="ananthanarayan sheikh" x1="155" y1="36" x2="210" y2="301" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="ananthanarayan talukdar" x1="155" y1="36" x2="184" y2="166" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="das lahiri" x1="118" y1="136" x2="132" y2="261" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="das sheikh" x1="118" y1="136" x2="210" y2="301" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="das talukdar" x1="118" y1="136" x2="184" y2="166" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="lahiri sheikh" x1="132" y1="261" x2="210" y2="301" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="lahiri talukdar" x1="132" y1="261" x2="184" y2="166" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<line data-pair="sheikh talukdar" x1="210" y1="301" x2="184" y2="166" stroke="#27363F" stroke-width="1.9" stroke-opacity="0.58"/>
+<g class="person" data-person="ananthanarayan" transform="translate(155 36)">
+<circle class="halo" r="16" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="10" fill="#27363F" stroke="#27363F" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="end">
+<tspan x="-17" y="-3">B.</tspan>
+<tspan x="-17" y="13">Ananthanarayan</tspan>
+</text>
+</g>
+<g class="person" data-person="bera" transform="translate(232 62)">
+<circle class="halo" r="13" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="7" fill="#DCE0E8" stroke="#685652" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="start">
+<tspan x="14" y="-3">Souvik</tspan>
+<tspan x="14" y="13">Bera</tspan>
+</text>
+</g>
+<g class="person" data-person="chakrabarty" transform="translate(243 226)">
+<circle class="halo" r="13" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="7" fill="#DCE0E8" stroke="#685652" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="start">
+<tspan x="14" y="-3">Subhasish</tspan>
+<tspan x="14" y="13">Chakrabarty</tspan>
+</text>
+</g>
+<g class="person" data-person="das" transform="translate(118 136)">
+<circle class="halo" r="16" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="10" fill="#27363F" stroke="#27363F" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="end">
+<tspan x="-17" y="-3">Souradeep</tspan>
+<tspan x="-17" y="13">Das</tspan>
+</text>
+</g>
+<g class="person" data-person="lahiri" transform="translate(132 261)">
+<circle class="halo" r="16" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="10" fill="#27363F" stroke="#27363F" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="end">
+<tspan x="-17" y="-3">Amitabha</tspan>
+<tspan x="-17" y="13">Lahiri</tspan>
+</text>
+</g>
+<g class="person" data-person="sheikh" transform="translate(210 301)">
+<circle class="halo" r="16" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="10" fill="#27363F" stroke="#27363F" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="start">
+<tspan x="17" y="-3">Suhas</tspan>
+<tspan x="17" y="13">Sheikh</tspan>
+</text>
+</g>
+<g class="person" data-person="krishnan" transform="translate(265 137)">
+<circle class="halo" r="13" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0"/>
+<circle r="21" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle class="dot" r="7" fill="#DCE0E8" stroke="#685652" stroke-width="2.3"/>
+<text class="author" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="13" fill="#27363F" text-anchor="start">
+<tspan x="14" y="-3">Chethan</tspan>
+<tspan x="14" y="13">Krishnan</tspan>
+</text>
+</g>
+<g class="person" data-person="talukdar" transform="translate(184 166)">
+<circle class="halo" r="25" stroke="#6B212C" fill="none" stroke-width="1.8" opacity="0.62"/>
+<circle r="22" fill="#DCE0E8" fill-opacity="0" pointer-events="all"/>
+<circle r="19" fill="#6B212C"/><text y="6" text-anchor="middle" font-family="Georgia, Times New Roman, DejaVu Serif, serif" font-size="17" fill="#FFFFFF">ST</text>
+</g>
+</svg>

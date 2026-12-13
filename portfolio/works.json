@@ -1,0 +1,66 @@
+[
+  {
+    "year": 2026,
+    "id": "topology",
+    "kind": "Book preprint",
+    "title": "Elements of Topology, Differential Geometry and General Relativity for Physicists: A Mathematica-based Tutorial Approach",
+    "short": "Topology and relativity",
+    "authors": [
+      "ananthanarayan",
+      "bera",
+      "chakrabarty",
+      "das",
+      "lahiri",
+      "sheikh",
+      "talukdar"
+    ],
+    "arxiv": "2608.23266",
+    "notebooks": "https://github.com/sarthak-hep/sarthak-hep/blob/main/docs/book.md#chapter-guide"
+  },
+  {
+    "year": 2025,
+    "id": "fzz",
+    "kind": "Journal article",
+    "title": "A Vestige of FZZ Duality in Higher Dimensions",
+    "short": "FZZ duality",
+    "authors": [
+      "krishnan",
+      "talukdar"
+    ],
+    "doi": "10.1007/JHEP01(2025)177",
+    "arxiv": "2411.16669",
+    "journal": "Journal of High Energy Physics",
+    "issue": "01, 177"
+  },
+  {
+    "year": 2024,
+    "id": "group-theory",
+    "kind": "Journal article",
+    "title": "Group Theory in Physics: An Introduction with Mathematica",
+    "short": "Group theory",
+    "authors": [
+      "ananthanarayan",
+      "das",
+      "lahiri",
+      "sheikh",
+      "talukdar"
+    ],
+    "journal": "The European Physical Journal Special Topics",
+    "issue": "233, 1443–1513",
+    "doi": "10.1140/epjs/s11734-024-01245-9",
+    "arxiv": "2408.01441",
+    "notebooks": "https://github.com/iisc-ug-20/Group_Theory_for_Mathematica"
+  },
+  {
+    "year": 2023,
+    "id": "information",
+    "kind": "Expository article",
+    "title": "An Excursion to the Information Paradox",
+    "authors": [
+      "talukdar"
+    ],
+    "journal": "The Journal of Young Physicists",
+    "issue": "9 November 2023",
+    "url": "https://www.journalofyoungphysicists.org/post/an-excursion-to-the-information-paradox"
+  }
+]
