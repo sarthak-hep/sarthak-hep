@@ -25,9 +25,6 @@ Can an AI reviewer recognise when the evidence leaves a question open? An explor
 
 Substituting a solution back into a crossing equation tells me that it works. Claiming it is the only physical solution requires ruling out alternatives. These papers inform how I decide what to automate, when to intervene and what evidence to ask for. The open questions are my own.
 
-**What can a single correlator tell us?**  
-[Ferrero and Meneghelli, *Unmixing the Wilson line defect CFT. Part II. Analytic bootstrap*](https://doi.org/10.1007/JHEP06%282024%29010) (JHEP, 2024) show how different correlation functions help separate contributions that appear together in a weighted average. In my Wilson surface problem, which additional correlators would distinguish operators that share the same symmetry labels?
-
 **When is a calculation complete?**  
 [Mao et al.](https://arxiv.org/abs/2610.21767) (2026 preprint) found that 83 of 229 attempts scoring at least 8/10 on the PhysClosureBench checklist still fell short of answering the full research question. Could an AI reviewer recognise that all the algebra is correct while the claim of uniqueness remains unsupported?
 
@@ -50,15 +47,15 @@ The three pairings describe the same four-point function. Requiring them to agre
 - [From a four-point function to operator dimensions](https://github.com/sarthak-hep/PhD-Upgrade#families-of-solutions-and-operator-data) explains how logarithms encode changes in the spectrum. A [standalone Python check](https://github.com/sarthak-hep/PhD-Upgrade/blob/main/tower-and-anomaly/check_ope.py) recovers all 29 saved rules with exact fractions.
 - [Why did two tests return False?](https://github.com/sarthak-hep/PhD-Upgrade/blob/main/docs/monodromy.md) A worked example of how a dilogarithm identity resolves two apparent failures of a symbolic calculation. The derivation can be read directly on GitHub.
 
-### [Ward identities on a surface defect](https://github.com/sarthak-hep/PhD-Upgrade/tree/main/surface-defect-ward)
+### [Ward identities on Surface Defect](https://github.com/sarthak-hep/PhD-Upgrade/tree/main/surface-defect-ward)
 
 A symmetry test can fail for each contribution to a correlator and pass for their sum. In the [tree-level calculation](https://github.com/sarthak-hep/PhD-Upgrade/blob/main/surface-defect-ward/W5_dgtz_tree.py), I separate the two membrane interactions and test each one at three pairs of cross-ratios. The individual terms give nonzero residuals. Together they cancel to within $2\times10^{-37}$ in the units used by the code. The test is sensitive to the relative strength of the two interactions.
 
-### [Towers of solutions and the defect anomaly](https://github.com/sarthak-hep/PhD-Upgrade/tree/main/tower-and-anomaly)
+### [Towers of Solutions and Defect Anomaly](https://github.com/sarthak-hep/PhD-Upgrade/tree/main/tower-and-anomaly)
 
 How far do two independent constraints narrow a family of solutions? Two examples, $H_{11}$ and $H_{13}$, have the same vanishing short-distance coefficient. The integrated anomaly separates them, giving $1$ and $0$ in units of $\pi$. Using the Barnes evaluation, the [exact calculation](https://github.com/sarthak-hep/PhD-Upgrade/blob/main/tower-and-anomaly/s5_two_functionals_exact.py) leaves five independent combinations invisible to both tests in the seven-function basis. The [calculation notes](https://github.com/sarthak-hep/PhD-Upgrade/tree/main/tower-and-anomaly#an-exact-example) document a discrepancy with an alternative finite sum.
 
-## [Weight-shifting operators](https://github.com/sarthak-hep/PhD-Upgrade/tree/main/weight-shifting)
+## [Weight-Shifting Operators](https://github.com/sarthak-hep/PhD-Upgrade/tree/main/weight-shifting)
 
 Can we reuse a known conformal block when we change the external fields but keep the exchanged operator fixed? I proposed adapting a [construction for unitary supergroups](https://arxiv.org/abs/2506.08682) to the symmetries of Wilson lines and surfaces. I worked with AI to implement the operators and test their covariance in Python. The lectures start with a one-dimensional example and build up to tensor fields in superspace.
 
